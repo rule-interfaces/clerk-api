@@ -1,0 +1,47 @@
+{
+  "namespace": "Clerk",
+  "operations": {
+    "GET /users": "list",
+    "GET /organizations": "list",
+    "GET /logs": "list",
+    "GET /logs/groups/{group_id}/events": "list",
+    "GET /directories/{directory_id}/groups": "list",
+    "GET /directories/{directory_id}/groups/{group_id}/members": "list",
+    "POST /organization_roles/{organization_role_id}/permissions/{permission_id}": "assign",
+    "DELETE /organization_roles/{organization_role_id}/permissions/{permission_id}": "remove",
+    "POST /role_sets/{role_set_key_or_id}/roles": "add",
+    "POST /sessions/{session_id}/tokens/{template_name}": "create",
+    "DELETE /billing/subscription_items/{subscription_item_id}": "cancel",
+    "PUT /templates/{template_type}/{slug}": "upsert",
+    "PUT /beta_features/domain": "update"
+  },
+  "steps": {
+    "/api_keys/{apiKeyID}": "apiKey",
+    "/sso_bypass_allowlist_users/{userID}": "ssoBypassAllowlistUser",
+    "/admin_portal_link_tokens/{adminPortalLinkTokenID}": "adminPortalLinkToken",
+    "/billing/statements/{statementID}": "statement",
+    "/logs/{event_time_and_id}": "log",
+    "/redirect_urls/{id}": "redirectUrl",
+    "/sign_ups/{id}": "signUp",
+    "/role_sets/{role_set_key_or_id}": "roleSet",
+    "/jwt_templates/{template_id}": "jwtTemplate",
+    "/organization_permissions/{permission_id}": "organizationPermission",
+    "/users/{user_id}/passkeys/{passkey_identification_id}": "passkey",
+    "/users/{user_id}/web3_wallets/{web3_wallet_identification_id}": "web3Wallet",
+    "/users/{user_id}/oauth_access_tokens/{provider}": "oauthAccessTokens",
+    "/sessions/{session_id}/tokens/{template_name}": "tokens",
+    "/organizations/{organization_id}/memberships/{user_id}": "membership",
+    "/directories/{directory_id}/group_role_mappings/{mapping_id}": "groupRoleMapping",
+    "/scim_directories/{scim_directory_id}/group_role_mappings/{mapping_id}": "groupRoleMapping",
+    "/machines/{machine_id}/scopes/{other_machine_id}": "scope"
+  },
+  "types": {
+    "Client-2": "RevokedClient",
+    "Session-2": "RevokedClientSession",
+    "CommerceSubscriptionItem-2": "BillingSubscriptionItem",
+    "CommercePlan-2": "BillingPlan",
+    "FeatureResponse-2": "BillingPlanFeature",
+    "CommercePerUnitTotal-2": "SubscriptionPerUnitTotal",
+    "CommercePerUnitTotalTier-2": "SubscriptionPerUnitTotalTier"
+  }
+}

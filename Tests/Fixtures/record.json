@@ -1,0 +1,2324 @@
+{
+  "calls": {
+    "DELETE /allowlist_identifiers/{identifier_id}": "allowlistIdentifiers(_:).delete",
+    "DELETE /api_keys/{apiKeyID}": "apiKey(_:).delete",
+    "DELETE /billing/subscription_items/{subscription_item_id}": "billing.subscriptionItem(_:).cancel",
+    "DELETE /billing/subscription_items/{subscription_item_id}/discounts/{discount_id}": "billing.subscriptionItem(_:).discount(_:).delete",
+    "DELETE /blocklist_identifiers/{identifier_id}": "blocklistIdentifiers(_:).delete",
+    "DELETE /directories/{directory_id}": "directory(_:).delete",
+    "DELETE /directories/{directory_id}/group_role_mappings/{mapping_id}": "directory(_:).groupRoleMapping(_:).delete",
+    "DELETE /domains/{domain_id}": "domain(_:).delete",
+    "DELETE /email_addresses/{email_address_id}": "emailAddress(_:).delete",
+    "DELETE /enterprise_connections/{enterprise_connection_id}": "enterpriseConnection(_:).delete",
+    "DELETE /invitations/{invitation_id}": "invitation(_:).delete",
+    "DELETE /jwt_templates/{template_id}": "jwtTemplate(_:).delete",
+    "DELETE /machines/{machine_id}": "machine(_:).delete",
+    "DELETE /machines/{machine_id}/scopes/{other_machine_id}": "machine(_:).scope(_:).delete",
+    "DELETE /oauth_applications/{oauth_application_id}": "oauthApplication(_:).delete",
+    "DELETE /organization_permissions/{permission_id}": "organizationPermission(_:).delete",
+    "DELETE /organization_roles/{organization_role_id}": "organizationRole(_:).delete",
+    "DELETE /organization_roles/{organization_role_id}/permissions/{permission_id}": "organizationRole(_:).permission(_:).remove",
+    "DELETE /organizations/{organization_id}": "organization(_:).delete",
+    "DELETE /organizations/{organization_id}/domains/{domain_id}": "organization(_:).domain(_:).delete",
+    "DELETE /organizations/{organization_id}/logo": "organization(_:).logo.delete",
+    "DELETE /organizations/{organization_id}/memberships/{user_id}": "organization(_:).membership(_:).delete",
+    "DELETE /phone_numbers/{phone_number_id}": "phoneNumber(_:).delete",
+    "DELETE /redirect_urls/{id}": "redirectUrl(_:).delete",
+    "DELETE /saml_connections/{saml_connection_id}": "samlConnection(_:).delete",
+    "DELETE /scim_directories/{scim_directory_id}": "scimDirectory(_:).delete",
+    "DELETE /scim_directories/{scim_directory_id}/group_role_mappings/{mapping_id}": "scimDirectory(_:).groupRoleMapping(_:).delete",
+    "DELETE /sso_bypass_allowlist_users/{userID}": "ssoBypassAllowlistUser(_:).delete",
+    "DELETE /users/{user_id}": "user(_:).delete",
+    "DELETE /users/{user_id}/backup_code": "user(_:).backupCode.delete",
+    "DELETE /users/{user_id}/biometric_credentials/{biometric_credential_id}": "user(_:).biometricCredential(_:).delete",
+    "DELETE /users/{user_id}/external_accounts/{external_account_id}": "user(_:).externalAccount(_:).delete",
+    "DELETE /users/{user_id}/mfa": "user(_:).mfa.delete",
+    "DELETE /users/{user_id}/passkeys/{passkey_identification_id}": "user(_:).passkey(_:).delete",
+    "DELETE /users/{user_id}/profile_image": "user(_:).profileImage.delete",
+    "DELETE /users/{user_id}/totp": "user(_:).totp.delete",
+    "DELETE /users/{user_id}/trusted_devices/{trusted_device_id}": "user(_:).trustedDevice(_:).delete",
+    "DELETE /users/{user_id}/web3_wallets/{web3_wallet_identification_id}": "user(_:).web3Wallet(_:).delete",
+    "DELETE /waitlist_entries/{waitlist_entry_id}": "waitlistEntry(_:).delete",
+    "DELETE /webhooks/svix": "webhooks.svix.delete",
+    "GET /allowlist_identifiers": "allowlistIdentifiers.list",
+    "GET /api_keys": "apiKeys.list",
+    "GET /api_keys/{apiKeyID}": "apiKey(_:).get",
+    "GET /api_keys/{apiKeyID}/secret": "apiKey(_:).secret.get",
+    "GET /billing/plans": "billing.plans.list",
+    "GET /billing/prices": "billing.prices.list",
+    "GET /billing/statements": "billing.statements.list",
+    "GET /billing/statements/{statementID}": "billing.statement(_:).get",
+    "GET /billing/statements/{statementID}/payment_attempts": "billing.statement(_:).paymentAttempts.list",
+    "GET /billing/subscription_items": "billing.subscriptionItems.list",
+    "GET /blocklist_identifiers": "blocklistIdentifiers.list",
+    "GET /clients": "clients.list",
+    "GET /clients/{client_id}": "client(_:).get",
+    "GET /directories": "directories.list",
+    "GET /directories/{directory_id}": "directory(_:).get",
+    "GET /directories/{directory_id}/group_role_mappings": "directory(_:).groupRoleMappings.list",
+    "GET /directories/{directory_id}/groups": "directory(_:).groups.list",
+    "GET /directories/{directory_id}/groups/{group_id}": "directory(_:).group(_:).get",
+    "GET /directories/{directory_id}/groups/{group_id}/members": "directory(_:).group(_:).members.list",
+    "GET /domains": "domains.list",
+    "GET /email_addresses/{email_address_id}": "emailAddress(_:).get",
+    "GET /enterprise_connections": "enterpriseConnections.list",
+    "GET /enterprise_connections/{enterprise_connection_id}": "enterpriseConnection(_:).get",
+    "GET /enterprise_connections/{enterprise_connection_id}/test_runs": "enterpriseConnection(_:).testRuns.list",
+    "GET /instance": "instance.get",
+    "GET /instance/communication": "instance.communication.get",
+    "GET /instance/oauth_application_settings": "instance.oauthApplicationSettings.get",
+    "GET /instance/organization_settings": "instance.organizationSettings.get",
+    "GET /instance/protect": "instance.protect.get",
+    "GET /invitations": "invitations.list",
+    "GET /jwks": "jwks.get",
+    "GET /jwt_templates": "jwtTemplates.list",
+    "GET /jwt_templates/{template_id}": "jwtTemplate(_:).get",
+    "GET /logs": "logs.list",
+    "GET /logs/groups/{group_id}/events": "logs.group(_:).events.list",
+    "GET /logs/schemas": "logs.schemas.get",
+    "GET /logs/types": "logs.types.list",
+    "GET /logs/{event_time_and_id}": "log(_:).get",
+    "GET /m2m_tokens": "m2mTokens.list",
+    "GET /machines": "machines.list",
+    "GET /machines/{machine_id}": "machine(_:).get",
+    "GET /machines/{machine_id}/secret_key": "machine(_:).secretKey.get",
+    "GET /oauth_applications": "oauthApplications.list",
+    "GET /oauth_applications/{oauth_application_id}": "oauthApplication(_:).get",
+    "GET /organization_domains": "organizationDomains.list",
+    "GET /organization_invitations": "organizationInvitations.list",
+    "GET /organization_memberships": "organizationMemberships.list",
+    "GET /organization_permissions": "organizationPermissions.list",
+    "GET /organization_permissions/{permission_id}": "organizationPermission(_:).get",
+    "GET /organization_roles": "organizationRoles.list",
+    "GET /organization_roles/{organization_role_id}": "organizationRole(_:).get",
+    "GET /organizations": "organizations.list",
+    "GET /organizations/{organization_id}": "organization(_:).get",
+    "GET /organizations/{organization_id}/billing/credits": "organization(_:).billing.credits.get",
+    "GET /organizations/{organization_id}/billing/subscription": "organization(_:).billing.subscription.get",
+    "GET /organizations/{organization_id}/domains": "organization(_:).domains.list",
+    "GET /organizations/{organization_id}/invitations": "organization(_:).invitations.list",
+    "GET /organizations/{organization_id}/invitations/pending": "organization(_:).invitations.pending.list",
+    "GET /organizations/{organization_id}/invitations/{invitation_id}": "organization(_:).invitation(_:).get",
+    "GET /organizations/{organization_id}/memberships": "organization(_:).memberships.list",
+    "GET /phone_numbers/{phone_number_id}": "phoneNumber(_:).get",
+    "GET /public/interstitial": "public.interstitial.get",
+    "GET /redirect_urls": "redirectUrls.list",
+    "GET /redirect_urls/{id}": "redirectUrl(_:).get",
+    "GET /role_sets": "roleSets.list",
+    "GET /role_sets/{role_set_key_or_id}": "roleSet(_:).get",
+    "GET /saml_connections": "samlConnections.list",
+    "GET /saml_connections/{saml_connection_id}": "samlConnection(_:).get",
+    "GET /scim_directories": "scimDirectories.list",
+    "GET /scim_directories/{scim_directory_id}": "scimDirectory(_:).get",
+    "GET /scim_directories/{scim_directory_id}/group_role_mappings": "scimDirectory(_:).groupRoleMappings.list",
+    "GET /sessions": "sessions.list",
+    "GET /sessions/{session_id}": "session(_:).get",
+    "GET /sessions/{session_id}/reverifications/{reverification_id}": "session(_:).reverification(_:).get",
+    "GET /sign_ups/{id}": "signUp(_:).get",
+    "GET /signing_keys": "signingKeys.list",
+    "GET /sso_bypass_allowlist_users": "ssoBypassAllowlistUsers.list",
+    "GET /templates/{template_type}": "templateType(_:).list",
+    "GET /templates/{template_type}/{slug}": "templates(_:_:).get",
+    "GET /users": "users.list",
+    "GET /users/count": "users.count.get",
+    "GET /users/{user_id}": "user(_:).get",
+    "GET /users/{user_id}/billing/credits": "user(_:).billing.credits.get",
+    "GET /users/{user_id}/billing/subscription": "user(_:).billing.subscription.get",
+    "GET /users/{user_id}/biometric_credentials": "user(_:).biometricCredentials.list",
+    "GET /users/{user_id}/oauth_access_tokens/{provider}": "user(_:).oauthAccessTokens(_:).list",
+    "GET /users/{user_id}/organization_invitations": "user(_:).organizationInvitations.list",
+    "GET /users/{user_id}/organization_memberships": "user(_:).organizationMemberships.list",
+    "GET /users/{user_id}/trusted_devices": "user(_:).trustedDevices.list",
+    "GET /waitlist_entries": "waitlistEntries.list",
+    "PATCH /api_keys/{apiKeyID}": "apiKey(_:).update",
+    "PATCH /beta_features/instance_settings": "betaFeatures.instanceSettings.update",
+    "PATCH /directories/{directory_id}": "directory(_:).update",
+    "PATCH /domains/{domain_id}": "domain(_:).update",
+    "PATCH /email_addresses/{email_address_id}": "emailAddress(_:).update",
+    "PATCH /enterprise_connections/{enterprise_connection_id}": "enterpriseConnection(_:).update",
+    "PATCH /instance": "instance.update",
+    "PATCH /instance/communication": "instance.communication.update",
+    "PATCH /instance/oauth_application_settings": "instance.oauthApplicationSettings.update",
+    "PATCH /instance/organization_settings": "instance.organizationSettings.update",
+    "PATCH /instance/protect": "instance.protect.update",
+    "PATCH /instance/restrictions": "instance.restrictions.update",
+    "PATCH /jwt_templates/{template_id}": "jwtTemplate(_:).update",
+    "PATCH /machines/{machine_id}": "machine(_:).update",
+    "PATCH /oauth_applications/{oauth_application_id}": "oauthApplication(_:).update",
+    "PATCH /organization_permissions/{permission_id}": "organizationPermission(_:).update",
+    "PATCH /organization_roles/{organization_role_id}": "organizationRole(_:).update",
+    "PATCH /organizations/{organization_id}": "organization(_:).update",
+    "PATCH /organizations/{organization_id}/domains/{domain_id}": "organization(_:).domain(_:).update",
+    "PATCH /organizations/{organization_id}/memberships/{user_id}": "organization(_:).membership(_:).update",
+    "PATCH /organizations/{organization_id}/memberships/{user_id}/metadata": "organization(_:).membership(_:).metadata.update",
+    "PATCH /organizations/{organization_id}/metadata": "organization(_:).metadata.update",
+    "PATCH /phone_numbers/{phone_number_id}": "phoneNumber(_:).update",
+    "PATCH /role_sets/{role_set_key_or_id}": "roleSet(_:).update",
+    "PATCH /saml_connections/{saml_connection_id}": "samlConnection(_:).update",
+    "PATCH /scim_directories/{scim_directory_id}": "scimDirectory(_:).update",
+    "PATCH /sessions/{session_id}": "session(_:).update",
+    "PATCH /sign_ups/{id}": "signUp(_:).update",
+    "PATCH /users/{user_id}": "user(_:).update",
+    "PATCH /users/{user_id}/metadata": "user(_:).metadata.update",
+    "POST /actor_tokens": "actorTokens.create",
+    "POST /actor_tokens/{actor_token_id}/revoke": "actorToken(_:).revoke",
+    "POST /admin_portal_link_tokens": "adminPortalLinkTokens.create",
+    "POST /admin_portal_link_tokens/{adminPortalLinkTokenID}/revoke": "adminPortalLinkToken(_:).revoke",
+    "POST /agents/tasks": "agents.tasks.create",
+    "POST /agents/tasks/{agent_task_id}/revoke": "agents.agentTask(_:).revoke",
+    "POST /allowlist_identifiers": "allowlistIdentifiers.create",
+    "POST /api_keys": "apiKeys.create",
+    "POST /api_keys/verify": "apiKeys.verify.create",
+    "POST /api_keys/{apiKeyID}/revoke": "apiKey(_:).revoke",
+    "POST /billing/prices": "billing.prices.create",
+    "POST /billing/subscription_items/{subscription_item_id}/discounts": "billing.subscriptionItem(_:).discounts.create",
+    "POST /billing/subscription_items/{subscription_item_id}/extend_free_trial": "billing.subscriptionItem(_:).extendFreeTrial",
+    "POST /billing/subscription_items/{subscription_item_id}/price_transition": "billing.subscriptionItem(_:).priceTransition",
+    "POST /blocklist_identifiers": "blocklistIdentifiers.create",
+    "POST /clients/verify": "clients.verify.create",
+    "POST /clients/{client_id}/revoke": "client(_:).revoke",
+    "POST /directories": "directories.create",
+    "POST /directories/{directory_id}/group_role_mappings": "directory(_:).groupRoleMappings.create",
+    "POST /directories/{directory_id}/rotate_api_key": "directory(_:).rotateApiKey",
+    "POST /domains": "domains.create",
+    "POST /email_addresses": "emailAddresses.create",
+    "POST /email_addresses/{email_address_id}/attempt_verification": "emailAddress(_:).attemptVerification",
+    "POST /email_addresses/{email_address_id}/prepare_verification": "emailAddress(_:).prepareVerification",
+    "POST /enterprise_connections": "enterpriseConnections.create",
+    "POST /enterprise_connections/{enterprise_connection_id}/test_runs": "enterpriseConnection(_:).testRuns.create",
+    "POST /instance/change_domain": "instance.changeDomain.create",
+    "POST /invitations": "invitations.create",
+    "POST /invitations/bulk": "invitations.bulk.create",
+    "POST /invitations/{invitation_id}/revoke": "invitation(_:).revoke",
+    "POST /jwt_templates": "jwtTemplates.create",
+    "POST /m2m_tokens": "m2mTokens.create",
+    "POST /m2m_tokens/verify": "m2mTokens.verify.create",
+    "POST /m2m_tokens/{m2m_token_id}/revoke": "m2mToken(_:).revoke",
+    "POST /machines": "machines.create",
+    "POST /machines/{machine_id}/scopes": "machine(_:).scopes.create",
+    "POST /machines/{machine_id}/secret_key/rotate": "machine(_:).secretKey.rotate.create",
+    "POST /oauth_applications": "oauthApplications.create",
+    "POST /oauth_applications/access_tokens/verify": "oauthApplications.accessTokens.verify.create",
+    "POST /oauth_applications/{oauth_application_id}/revoke_token": "oauthApplication(_:).revokeToken",
+    "POST /oauth_applications/{oauth_application_id}/rotate_secret": "oauthApplication(_:).rotateSecret",
+    "POST /organization_permissions": "organizationPermissions.create",
+    "POST /organization_roles": "organizationRoles.create",
+    "POST /organization_roles/{organization_role_id}/permissions/{permission_id}": "organizationRole(_:).permission(_:).assign",
+    "POST /organizations": "organizations.create",
+    "POST /organizations/{organization_id}/billing/credits": "organization(_:).billing.credits.create",
+    "POST /organizations/{organization_id}/domains": "organization(_:).domains.create",
+    "POST /organizations/{organization_id}/domains/{domain_id}/verify_ownership": "organization(_:).domain(_:).verifyOwnership",
+    "POST /organizations/{organization_id}/invitations": "organization(_:).invitations.create",
+    "POST /organizations/{organization_id}/invitations/bulk": "organization(_:).invitations.bulk.create",
+    "POST /organizations/{organization_id}/invitations/{invitation_id}/revoke": "organization(_:).invitation(_:).revoke",
+    "POST /organizations/{organization_id}/memberships": "organization(_:).memberships.create",
+    "POST /phone_numbers": "phoneNumbers.create",
+    "POST /phone_numbers/{phone_number_id}/attempt_verification": "phoneNumber(_:).attemptVerification",
+    "POST /phone_numbers/{phone_number_id}/prepare_verification": "phoneNumber(_:).prepareVerification",
+    "POST /proxy_checks": "proxyChecks.create",
+    "POST /redirect_urls": "redirectUrls.create",
+    "POST /role_sets": "roleSets.create",
+    "POST /role_sets/{role_set_key_or_id}/replace": "roleSet(_:).replace",
+    "POST /role_sets/{role_set_key_or_id}/roles": "roleSet(_:).roles.add",
+    "POST /role_sets/{role_set_key_or_id}/roles/replace": "roleSet(_:).roles.replace.create",
+    "POST /saml_connections": "samlConnections.create",
+    "POST /scim_directories": "scimDirectories.create",
+    "POST /scim_directories/{scim_directory_id}/group_role_mappings": "scimDirectory(_:).groupRoleMappings.create",
+    "POST /scim_directories/{scim_directory_id}/rotate_api_key": "scimDirectory(_:).rotateApiKey",
+    "POST /sessions": "sessions.create",
+    "POST /sessions/{session_id}/refresh": "session(_:).refresh",
+    "POST /sessions/{session_id}/revoke": "session(_:).revoke",
+    "POST /sessions/{session_id}/tokens": "session(_:).tokens.create",
+    "POST /sessions/{session_id}/tokens/{template_name}": "session(_:).tokens(_:).create",
+    "POST /sign_in_tokens": "signInTokens.create",
+    "POST /sign_in_tokens/{sign_in_token_id}/revoke": "signInToken(_:).revoke",
+    "POST /signing_keys/{signing_key_id}/promote": "signingKey(_:).promote",
+    "POST /signing_keys/{signing_key_id}/revoke": "signingKey(_:).revoke",
+    "POST /signing_keys/{signing_key_id}/rollback": "signingKey(_:).rollback",
+    "POST /sso_bypass_allowlist_users": "ssoBypassAllowlistUsers.create",
+    "POST /templates/{template_type}/{slug}/preview": "templates(_:_:).preview",
+    "POST /templates/{template_type}/{slug}/revert": "templates(_:_:).revert",
+    "POST /templates/{template_type}/{slug}/toggle_delivery": "templates(_:_:).toggleDelivery",
+    "POST /testing_tokens": "testingTokens.create",
+    "POST /users": "users.create",
+    "POST /users/ban": "users.ban.create",
+    "POST /users/unban": "users.unban.create",
+    "POST /users/{user_id}/ban": "user(_:).ban",
+    "POST /users/{user_id}/billing/credits": "user(_:).billing.credits.create",
+    "POST /users/{user_id}/lock": "user(_:).lock",
+    "POST /users/{user_id}/merge": "user(_:).merge",
+    "POST /users/{user_id}/password/set_compromised": "user(_:).password.setCompromised.create",
+    "POST /users/{user_id}/password/unset_compromised": "user(_:).password.unsetCompromised.create",
+    "POST /users/{user_id}/profile_image": "user(_:).profileImage.create",
+    "POST /users/{user_id}/remove_password": "user(_:).removePassword",
+    "POST /users/{user_id}/unban": "user(_:).unban",
+    "POST /users/{user_id}/unlock": "user(_:).unlock",
+    "POST /users/{user_id}/verify_password": "user(_:).verifyPassword",
+    "POST /users/{user_id}/verify_totp": "user(_:).verifyTotp",
+    "POST /waitlist_entries": "waitlistEntries.create",
+    "POST /waitlist_entries/bulk": "waitlistEntries.bulk.create",
+    "POST /waitlist_entries/{waitlist_entry_id}/invite": "waitlistEntry(_:).invite",
+    "POST /waitlist_entries/{waitlist_entry_id}/reject": "waitlistEntry(_:).reject",
+    "POST /webhooks/svix": "webhooks.svix.create",
+    "POST /webhooks/svix_url": "webhooks.svixUrl.create",
+    "PUT /beta_features/domain": "betaFeatures.domain.update",
+    "PUT /directories/{directory_id}/group_role_mappings": "directory(_:).groupRoleMappings.replace",
+    "PUT /oauth_applications/{oauth_application_id}/logo": "oauthApplication(_:).logo.replace",
+    "PUT /organizations/{organization_id}/logo": "organization(_:).logo.replace",
+    "PUT /organizations/{organization_id}/metadata": "organization(_:).metadata.replace",
+    "PUT /scim_directories/{scim_directory_id}/group_role_mappings": "scimDirectory(_:).groupRoleMappings.replace",
+    "PUT /templates/{template_type}/{slug}": "templates(_:_:).upsert",
+    "PUT /users/{user_id}/email_address": "user(_:).emailAddress.replace",
+    "PUT /users/{user_id}/metadata": "user(_:).metadata.replace",
+    "PUT /users/{user_id}/phone_number": "user(_:).phoneNumber.replace"
+  },
+  "cases": {
+    "Clerk.API.AdminPortalLinkTokens.Reply.Create.Object": {
+      "admin_portal_link_token": "adminPortalLinkToken"
+    },
+    "Clerk.API.AdminPortalLinkTokens.Reply.Revoke.Object": {
+      "admin_portal_link_token": "adminPortalLinkToken"
+    },
+    "Clerk.API.Agents.Tasks.Request.Create.Permissions": {
+      "*": "empty"
+    },
+    "Clerk.API.ApiKeys.Reply.Create.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.ApiKeys.Reply.Delete.Deleted": {
+      "true": "true"
+    },
+    "Clerk.API.ApiKeys.Reply.Delete.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.ApiKeys.Reply.Get.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.ApiKeys.Reply.List.Data.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.ApiKeys.Reply.Revoke.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.ApiKeys.Reply.Update.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.ApiKeys.Request.ListQuery.IncludeInvalid": {
+      "false": "false",
+      "true": "true"
+    },
+    "Clerk.API.ApiKeys.Verify.Reply.Create.Object": {
+      "api_key": "apiKey"
+    },
+    "Clerk.API.Billing.Plans.Request.ListQuery.PayerType": {
+      "org": "org",
+      "user": "user"
+    },
+    "Clerk.API.Billing.Prices.Request.Create.SupportedBillingPeriods": {
+      "annual": "annual",
+      "both": "both",
+      "month": "month"
+    },
+    "Clerk.API.Billing.SubscriptionItems.Request.ListQuery.PayerType": {
+      "org": "org",
+      "user": "user"
+    },
+    "Clerk.API.Billing.SubscriptionItems.Request.ListQuery.Status": {
+      "active": "active",
+      "ended": "ended",
+      "free_trial": "freeTrial",
+      "past_due": "pastDue",
+      "upcoming": "upcoming"
+    },
+    "Clerk.API.Directories.GroupRoleMappings.Reply.Delete.Deleted": {
+      "true": "true"
+    },
+    "Clerk.API.Directories.GroupRoleMappings.Reply.Delete.Object": {
+      "directory_group_role_mapping": "directoryGroupRoleMapping"
+    },
+    "Clerk.API.EnterpriseConnections.Request.Create.Provider": {
+      "oidc_custom": "oidcCustom",
+      "oidc_github_enterprise": "oidcGithubEnterprise",
+      "oidc_gitlab": "oidcGitlab",
+      "saml_custom": "samlCustom",
+      "saml_google": "samlGoogle",
+      "saml_microsoft": "samlMicrosoft",
+      "saml_okta": "samlOkta"
+    },
+    "Clerk.API.EnterpriseConnections.Request.Create.Saml.LoginHint.Mode": {
+      "custom_attribute": "customAttribute",
+      "email_address": "emailAddress",
+      "off": "off"
+    },
+    "Clerk.API.EnterpriseConnections.Request.Update.Saml.LoginHint.Mode": {
+      "custom_attribute": "customAttribute",
+      "email_address": "emailAddress",
+      "off": "off"
+    },
+    "Clerk.API.EnterpriseConnections.TestRuns.Request.ListQuery.Status": {
+      "failed": "failed",
+      "pending": "pending",
+      "success": "success"
+    },
+    "Clerk.API.Instance.Request.Update.PreferredSignInStrategyWhenPasswordRequired": {
+      "otp": "otp",
+      "password": "password"
+    },
+    "Clerk.API.Invitations.Bulk.Request.CreateBody.TemplateSlug": {
+      "invitation": "invitation",
+      "waitlist_invitation": "waitlistInvitation"
+    },
+    "Clerk.API.Invitations.Reply.Revoke.Object": {
+      "invitation": "invitation"
+    },
+    "Clerk.API.Invitations.Reply.Revoke.Status": {
+      "revoked": "revoked"
+    },
+    "Clerk.API.Invitations.Request.Create.TemplateSlug": {
+      "invitation": "invitation",
+      "waitlist_invitation": "waitlistInvitation"
+    },
+    "Clerk.API.Invitations.Request.ListQuery.Status": {
+      "accepted": "accepted",
+      "expired": "expired",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.API.Logs.Groups.Events.Reply.List.Cursor.NextPageStatus": {
+      "false": "false",
+      "true": "true",
+      "unknown": "unknown"
+    },
+    "Clerk.API.Logs.Groups.Events.Reply.List.Data": {
+      "Log": "log",
+      "LogGroup": "logGroup"
+    },
+    "Clerk.API.Logs.Reply.List.Cursor.NextPageStatus": {
+      "false": "false",
+      "true": "true",
+      "unknown": "unknown"
+    },
+    "Clerk.API.Logs.Reply.List.Data": {
+      "Log": "log",
+      "LogGroup": "logGroup"
+    },
+    "Clerk.API.Logs.Request.ListQuery.FilterMatch": {
+      "all": "all",
+      "any": "any"
+    },
+    "Clerk.API.Logs.Request.ListQuery.View": {
+      "flat": "flat",
+      "grouped": "grouped"
+    },
+    "Clerk.API.M2mTokens.Reply.Create.Object": {
+      "machine_to_machine_token": "machineToMachineToken"
+    },
+    "Clerk.API.M2mTokens.Reply.List.M2mTokens.Object": {
+      "machine_to_machine_token": "machineToMachineToken"
+    },
+    "Clerk.API.M2mTokens.Reply.Revoke.Object": {
+      "machine_to_machine_token": "machineToMachineToken"
+    },
+    "Clerk.API.M2mTokens.Request.Create.TokenFormat": {
+      "jwt": "jwt",
+      "opaque": "opaque"
+    },
+    "Clerk.API.M2mTokens.Verify.Reply.Create.Object": {
+      "machine_to_machine_token": "machineToMachineToken"
+    },
+    "Clerk.API.Machines.Reply.Create.Object": {
+      "machine": "machine"
+    },
+    "Clerk.API.Machines.Reply.Delete.Deleted": {
+      "true": "true"
+    },
+    "Clerk.API.Machines.Reply.Delete.Object": {
+      "machine": "machine"
+    },
+    "Clerk.API.Machines.Scopes.Reply.Delete.Deleted": {
+      "true": "true"
+    },
+    "Clerk.API.Machines.Scopes.Reply.Delete.Object": {
+      "machine_scope": "machineScope"
+    },
+    "Clerk.API.Machines.SecretKey.Reply.Get.Object": {
+      "machine_secret_key": "machineSecretKey"
+    },
+    "Clerk.API.Machines.SecretKey.Rotate.Reply.Create.Object": {
+      "machine_secret_key": "machineSecretKey"
+    },
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create": {
+      "object(active=false)": "active",
+      "object(object=clerk_idp_oauth_access_token)": "clerkIdpOauthAccessToken"
+    },
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.Active.ActiveValue": {
+      "false": "false"
+    },
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.ClerkIdpOauthAccessToken.Object": {
+      "clerk_idp_oauth_access_token": "clerkIdpOauthAccessToken"
+    },
+    "Clerk.API.OrganizationDomains.Request.ListQuery.Verified": {
+      "false": "false",
+      "true": "true"
+    },
+    "Clerk.API.OrganizationInvitations.Request.ListQuery.Status": {
+      "accepted": "accepted",
+      "expired": "expired",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.API.Organizations.Billing.Credits.Request.Create.Action": {
+      "decrease": "decrease",
+      "increase": "increase"
+    },
+    "Clerk.API.Organizations.Invitations.Request.ListQuery.Status": {
+      "accepted": "accepted",
+      "expired": "expired",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.API.Organizations.Reply.List": {
+      "OrganizationCursorPage": "organizationCursorPage",
+      "Organizations": "organizations",
+      "OrganizationsWithoutTotalCount": "organizationsWithoutTotalCount"
+    },
+    "Clerk.API.Organizations.Request.ListQuery.Pagination": {
+      "cursor": "cursor",
+      "offset": "offset"
+    },
+    "Clerk.API.RoleSets.Request.Create.TypeValue": {
+      "custom": "custom",
+      "initial": "initial"
+    },
+    "Clerk.API.SamlConnections.Request.Create.LoginHint.Mode": {
+      "custom_attribute": "customAttribute",
+      "email_address": "emailAddress",
+      "off": "off"
+    },
+    "Clerk.API.SamlConnections.Request.Create.Provider": {
+      "saml_custom": "samlCustom",
+      "saml_google": "samlGoogle",
+      "saml_microsoft": "samlMicrosoft",
+      "saml_okta": "samlOkta"
+    },
+    "Clerk.API.SamlConnections.Request.Update.LoginHint.Mode": {
+      "custom_attribute": "customAttribute",
+      "email_address": "emailAddress",
+      "off": "off"
+    },
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.Delete.Deleted": {
+      "true": "true"
+    },
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.Delete.Object": {
+      "scim_group_role_mapping": "scimGroupRoleMapping"
+    },
+    "Clerk.API.Sessions.Request.ListQuery.Status": {
+      "abandoned": "abandoned",
+      "active": "active",
+      "ended": "ended",
+      "expired": "expired",
+      "removed": "removed",
+      "replaced": "replaced",
+      "revoked": "revoked"
+    },
+    "Clerk.API.Sessions.Request.Refresh.Format": {
+      "cookie": "cookie",
+      "token": "token"
+    },
+    "Clerk.API.SignInTokens.Request.Create.SecondFactorVerification": {
+      "fresh": "fresh",
+      "stale": "stale"
+    },
+    "Clerk.API.Users.Billing.Credits.Request.Create.Action": {
+      "decrease": "decrease",
+      "increase": "increase"
+    },
+    "Clerk.API.Users.EmailAddress.Request.Replace.IdentificationStatus": {
+      "reserved": "reserved",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.API.Users.OauthAccessTokens.Reply.List.Object": {
+      "oauth_access_token": "oauthAccessToken"
+    },
+    "Clerk.API.Users.OrganizationInvitations.Request.ListQuery.Status": {
+      "accepted": "accepted",
+      "expired": "expired",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.API.Users.PhoneNumber.Request.Replace.IdentificationStatus": {
+      "reserved": "reserved",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.API.Users.Reply.List": {
+      "UserCursorPage": "userCursorPage",
+      "User[]": "list"
+    },
+    "Clerk.API.Users.Reply.VerifyTotp.CodeType": {
+      "backup_code": "backupCode",
+      "totp": "totp"
+    },
+    "Clerk.API.Users.Request.Create.EmailAddressIdentificationStatus": {
+      "reserved": "reserved",
+      "verified": "verified"
+    },
+    "Clerk.API.Users.Request.Create.PhoneNumberIdentificationStatus": {
+      "reserved": "reserved",
+      "verified": "verified"
+    },
+    "Clerk.API.Users.Request.ListQuery.Pagination": {
+      "cursor": "cursor",
+      "offset": "offset"
+    },
+    "Clerk.API.Users.Request.ListQuery.RemainingCount": {
+      "100": "_100",
+      "1000": "_1000",
+      "10000": "_10000",
+      "exact": "exact"
+    },
+    "Clerk.API.WaitlistEntries.Request.ListQuery.Status": {
+      "completed": "completed",
+      "invited": "invited",
+      "pending": "pending",
+      "rejected": "rejected"
+    },
+    "Clerk.ActorToken.Object": {
+      "actor_token": "actorToken"
+    },
+    "Clerk.ActorToken.Status": {
+      "accepted": "accepted",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.AgentTask.Object": {
+      "agent_task": "agentTask"
+    },
+    "Clerk.AllowlistIdentifier.IdentifierType": {
+      "email_address": "emailAddress",
+      "phone_number": "phoneNumber",
+      "web3_wallet": "web3Wallet"
+    },
+    "Clerk.BillingPaymentAttempt.Object": {
+      "commerce_payment": "commercePayment"
+    },
+    "Clerk.BillingPaymentAttempt.Status": {
+      "failed": "failed",
+      "paid": "paid",
+      "pending": "pending"
+    },
+    "Clerk.BillingPlan.Object": {
+      "commerce_plan": "commercePlan"
+    },
+    "Clerk.BillingPlanFeature.Object": {
+      "feature": "feature"
+    },
+    "Clerk.BillingPriceResponse.Object": {
+      "commerce_price": "commercePrice"
+    },
+    "Clerk.BillingPriceResponse.SupportedBillingPeriods": {
+      "annual": "annual",
+      "both": "both",
+      "month": "month"
+    },
+    "Clerk.BillingStatement.Groups.Object": {
+      "commerce_statement_group": "commerceStatementGroup"
+    },
+    "Clerk.BillingStatement.Object": {
+      "commerce_statement": "commerceStatement"
+    },
+    "Clerk.BillingStatement.Status": {
+      "closed": "closed",
+      "open": "open"
+    },
+    "Clerk.BillingSubscriptionItem.Object": {
+      "commerce_subscription_item": "commerceSubscriptionItem"
+    },
+    "Clerk.BillingSubscriptionItem.Payer.Object": {
+      "commerce_payer": "commercePayer"
+    },
+    "Clerk.BillingSubscriptionItem.PaymentSource.Object": {
+      "commerce_source": "commerceSource"
+    },
+    "Clerk.BillingSubscriptionItem.PaymentSource.PaymentMethod": {
+      "apple_pay": "applePay",
+      "card": "card",
+      "google_pay": "googlePay"
+    },
+    "Clerk.BillingSubscriptionItem.PaymentSource.Status": {
+      "active": "active",
+      "disconnected": "disconnected"
+    },
+    "Clerk.BillingSubscriptionItem.Plan.Object": {
+      "commerce_plan": "commercePlan"
+    },
+    "Clerk.BillingSubscriptionItem.PlanPeriod": {
+      "annual": "annual",
+      "month": "month"
+    },
+    "Clerk.BillingSubscriptionItem.Status": {
+      "abandoned": "abandoned",
+      "active": "active",
+      "ended": "ended",
+      "incomplete": "incomplete",
+      "past_due": "pastDue",
+      "upcoming": "upcoming"
+    },
+    "Clerk.BiometricCredential.Algorithm": {
+      "ES256": "es256"
+    },
+    "Clerk.BiometricCredential.Object": {
+      "trusted_device": "trustedDevice"
+    },
+    "Clerk.BiometricCredential.Platform": {
+      "android": "android",
+      "ios": "ios"
+    },
+    "Clerk.BiometricCredential.Status": {
+      "active": "active",
+      "revoked": "revoked"
+    },
+    "Clerk.BlocklistIdentifier.IdentifierType": {
+      "email_address": "emailAddress",
+      "phone_number": "phoneNumber",
+      "web3_wallet": "web3Wallet"
+    },
+    "Clerk.Client.Object": {
+      "client": "client"
+    },
+    "Clerk.CommerceDiscountRedemptionResponse.Effect": {
+      "fixed_amount": "fixedAmount",
+      "percentage": "percentage"
+    },
+    "Clerk.CommerceDiscountRedemptionResponse.Object": {
+      "commerce_discount_redemption": "commerceDiscountRedemption"
+    },
+    "Clerk.CommerceDiscountRedemptionResponse.Source": {
+      "manual": "manual",
+      "promo_code": "promoCode",
+      "promotion": "promotion"
+    },
+    "Clerk.CommerceDiscountRedemptionResponse.Status": {
+      "active": "active",
+      "exhausted": "exhausted",
+      "removed": "removed"
+    },
+    "Clerk.CommercePayerResponse.Object": {
+      "commerce_payer": "commercePayer"
+    },
+    "Clerk.CommercePaymentMethodResponse.Object": {
+      "commerce_payment_method": "commercePaymentMethod"
+    },
+    "Clerk.CommercePaymentMethodResponse.PaymentType": {
+      "card": "card",
+      "link": "link",
+      "payer-credits": "payerCredits"
+    },
+    "Clerk.CommercePaymentMethodResponse.Status": {
+      "active": "active",
+      "disconnected": "disconnected"
+    },
+    "Clerk.CommercePlan.Object": {
+      "commerce_plan": "commercePlan"
+    },
+    "Clerk.CommercePriceTransitionDetails.EffectiveMode": {
+      "end_of_period": "endOfPeriod",
+      "immediate": "immediate"
+    },
+    "Clerk.CommercePriceTransitionDetails.PreviousSubscriptionItemStatus": {
+      "abandoned": "abandoned",
+      "canceled": "canceled",
+      "ended": "ended"
+    },
+    "Clerk.CommercePriceTransitionResponse.Object": {
+      "commerce_price_transition": "commercePriceTransition"
+    },
+    "Clerk.CommerceSubscription.Object": {
+      "commerce_subscription": "commerceSubscription"
+    },
+    "Clerk.CommerceSubscription.Status": {
+      "abandoned": "abandoned",
+      "active": "active",
+      "canceled": "canceled",
+      "ended": "ended",
+      "incomplete": "incomplete",
+      "past_due": "pastDue"
+    },
+    "Clerk.CommerceSubscriptionItem.Object": {
+      "commerce_subscription_item": "commerceSubscriptionItem"
+    },
+    "Clerk.CommerceSubscriptionItem.Plan.Object": {
+      "commerce_plan": "commercePlan"
+    },
+    "Clerk.CommerceSubscriptionItem.PlanPeriod": {
+      "annual": "annual",
+      "month": "month"
+    },
+    "Clerk.CommerceSubscriptionItem.Status": {
+      "abandoned": "abandoned",
+      "active": "active",
+      "canceled": "canceled",
+      "ended": "ended",
+      "expired": "expired",
+      "incomplete": "incomplete",
+      "past_due": "pastDue",
+      "upcoming": "upcoming"
+    },
+    "Clerk.Cookies.Object": {
+      "cookies": "cookies"
+    },
+    "Clerk.DNSTarget.AutomationDisposition": {
+      "already_satisfied": "alreadySatisfied",
+      "manual_resolution_required": "manualResolutionRequired",
+      "safe_to_create": "safeToCreate"
+    },
+    "Clerk.DNSTarget.RecordType": {
+      "CNAME": "cname",
+      "TXT": "txt"
+    },
+    "Clerk.Directory.Object": {
+      "directory": "directory"
+    },
+    "Clerk.DirectoryGroup.Object": {
+      "directory_group": "directoryGroup"
+    },
+    "Clerk.DirectoryGroupMember.Object": {
+      "directory_group_member": "directoryGroupMember"
+    },
+    "Clerk.DirectoryGroupRoleMapping.Object": {
+      "directory_group_role_mapping": "directoryGroupRoleMapping"
+    },
+    "Clerk.Domain.Object": {
+      "domain": "domain"
+    },
+    "Clerk.EmailAddress.Object": {
+      "email_address": "emailAddress"
+    },
+    "Clerk.EmailAddress.Verification": {
+      "verification_admin": "verificationAdmin",
+      "verification_email_link": "verificationEmailLink",
+      "verification_from_oauth": "verificationFromOauth",
+      "verification_otp": "verificationOtp",
+      "verification_saml": "verificationSaml",
+      "verification_scim": "verificationScim",
+      "verification_ticket": "verificationTicket"
+    },
+    "Clerk.EnterpriseAccount.Object": {
+      "enterprise_account": "enterpriseAccount"
+    },
+    "Clerk.EnterpriseAccount.ProtocolValue": {
+      "oauth": "oauth",
+      "saml": "saml"
+    },
+    "Clerk.EnterpriseAccount.Verification": {
+      "verification_oauth": "verificationOauth",
+      "verification_saml": "verificationSaml",
+      "verification_ticket": "verificationTicket"
+    },
+    "Clerk.EnterpriseConnection.Object": {
+      "enterprise_connection": "enterpriseConnection"
+    },
+    "Clerk.EnterpriseConnection.SamlConnection.LoginHint.Mode": {
+      "custom_attribute": "customAttribute",
+      "email_address": "emailAddress",
+      "off": "off"
+    },
+    "Clerk.EnterpriseConnectionTestRun.ConnectionType": {
+      "oauth": "oauth",
+      "saml": "saml"
+    },
+    "Clerk.EnterpriseConnectionTestRun.Status": {
+      "failed": "failed",
+      "pending": "pending",
+      "success": "success"
+    },
+    "Clerk.ExternalAccountWithVerification.Object": {
+      "external_account": "externalAccount",
+      "facebook_account": "facebookAccount",
+      "google_account": "googleAccount"
+    },
+    "Clerk.ExternalAccountWithVerification.Verification": {
+      "verification_google_one_tap": "verificationGoogleOneTap",
+      "verification_oauth": "verificationOauth"
+    },
+    "Clerk.FeatureResponse.Object": {
+      "feature": "feature"
+    },
+    "Clerk.Instance.Object": {
+      "instance": "instance"
+    },
+    "Clerk.InstanceCommunication.Object": {
+      "instance_communication": "instanceCommunication"
+    },
+    "Clerk.InstanceProtect.Object": {
+      "instance_protect": "instanceProtect"
+    },
+    "Clerk.InstanceRestrictions.Object": {
+      "instance_restrictions": "instanceRestrictions"
+    },
+    "Clerk.Invitation.Object": {
+      "invitation": "invitation"
+    },
+    "Clerk.Invitation.Status": {
+      "accepted": "accepted",
+      "expired": "expired",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.JWKS.Keys": {
+      "JWKS.ecdsa.PrivateKey": "jwksEcdsaPrivateKey",
+      "JWKS.ecdsa.PublicKey": "jwksEcdsaPublicKey",
+      "JWKS.ed25519.PrivateKey": "jwksEd25519PrivateKey",
+      "JWKS.ed25519.PublicKey": "jwksEd25519PublicKey",
+      "JWKS.rsa.PrivateKey": "jwksRsaPrivateKey",
+      "JWKS.rsa.PublicKey": "jwksRsaPublicKey",
+      "JWKS.symmetric.Key": "jwksSymmetricKey"
+    },
+    "Clerk.JWKSEcdsaPrivateKey.Kty": {
+      "EC": "ec"
+    },
+    "Clerk.JWKSEcdsaPublicKey.Kty": {
+      "EC": "ec"
+    },
+    "Clerk.JWKSEd25519PrivateKey.Crv": {
+      "Ed25519": "ed25519"
+    },
+    "Clerk.JWKSEd25519PrivateKey.Kty": {
+      "OKP": "okp"
+    },
+    "Clerk.JWKSEd25519PublicKey.Crv": {
+      "Ed25519": "ed25519"
+    },
+    "Clerk.JWKSEd25519PublicKey.Kty": {
+      "OKP": "okp"
+    },
+    "Clerk.JWKSRsaPrivateKey.Kty": {
+      "RSA": "rsa"
+    },
+    "Clerk.JWKSRsaPublicKey.Kty": {
+      "RSA": "rsa"
+    },
+    "Clerk.JWKSSymmetricKey.Kty": {
+      "oct": "oct"
+    },
+    "Clerk.JWTTemplate.Object": {
+      "jwt_template": "jwtTemplate"
+    },
+    "Clerk.LogGroup.Object": {
+      "log_group": "logGroup"
+    },
+    "Clerk.LogSchemaField.TypeValue": {
+      "boolean": "boolean",
+      "integer": "integer",
+      "number": "number",
+      "string": "string"
+    },
+    "Clerk.Machine.Object": {
+      "machine": "machine"
+    },
+    "Clerk.MachineScope.Object": {
+      "machine_scope": "machineScope"
+    },
+    "Clerk.MachineWithoutScopedMachines.Object": {
+      "machine": "machine"
+    },
+    "Clerk.OAuthApplication.ClientIdMetadataDocumentDetails.MetadataStatus": {
+      "error": "error",
+      "metadata_unavailable": "metadataUnavailable",
+      "ok": "ok"
+    },
+    "Clerk.OAuthApplication.ClientIdMetadataDocumentDetails.Status": {
+      "blocked": "blocked",
+      "explicitly_allowed": "explicitlyAllowed",
+      "implicitly_allowed": "implicitlyAllowed"
+    },
+    "Clerk.OAuthApplication.Object": {
+      "oauth_application": "oauthApplication"
+    },
+    "Clerk.OAuthApplicationSettings.Object": {
+      "oauth_application_settings": "oauthApplicationSettings"
+    },
+    "Clerk.OAuthApplicationWithSecret.ClientIdMetadataDocumentDetails.MetadataStatus": {
+      "error": "error",
+      "metadata_unavailable": "metadataUnavailable",
+      "ok": "ok"
+    },
+    "Clerk.OAuthApplicationWithSecret.ClientIdMetadataDocumentDetails.Status": {
+      "blocked": "blocked",
+      "explicitly_allowed": "explicitlyAllowed",
+      "implicitly_allowed": "implicitlyAllowed"
+    },
+    "Clerk.OAuthApplicationWithSecret.Object": {
+      "oauth_application": "oauthApplication"
+    },
+    "Clerk.Organization.Object": {
+      "organization": "organization"
+    },
+    "Clerk.OrganizationDomain.EnrollmentMode": {
+      "automatic_invitation": "automaticInvitation",
+      "automatic_suggestion": "automaticSuggestion",
+      "enterprise_sso": "enterpriseSso",
+      "manual_invitation": "manualInvitation"
+    },
+    "Clerk.OrganizationDomain.Object": {
+      "organization_domain": "organizationDomain"
+    },
+    "Clerk.OrganizationInvitation.Object": {
+      "organization_invitation": "organizationInvitation"
+    },
+    "Clerk.OrganizationInvitationWithPublicOrganizationData.Object": {
+      "organization_invitation": "organizationInvitation"
+    },
+    "Clerk.OrganizationMembership.Object": {
+      "organization_membership": "organizationMembership"
+    },
+    "Clerk.OrganizationMembership.Organization.Object": {
+      "organization": "organization"
+    },
+    "Clerk.OrganizationSettings.DomainsEnrollmentModes": {
+      "automatic_invitation": "automaticInvitation",
+      "automatic_suggestion": "automaticSuggestion",
+      "manual_invitation": "manualInvitation"
+    },
+    "Clerk.OrganizationSettings.Object": {
+      "organization_settings": "organizationSettings"
+    },
+    "Clerk.OrganizationWithLogo.Object": {
+      "organization": "organization"
+    },
+    "Clerk.Passkey.Object": {
+      "passkey": "passkey"
+    },
+    "Clerk.Permission.Object": {
+      "permission": "permission"
+    },
+    "Clerk.PhoneNumber.Object": {
+      "phone_number": "phoneNumber"
+    },
+    "Clerk.PhoneNumber.Verification": {
+      "verification_admin": "verificationAdmin",
+      "verification_otp": "verificationOtp"
+    },
+    "Clerk.ProxyCheck.Object": {
+      "proxy_check": "proxyCheck"
+    },
+    "Clerk.RedirectURL.Object": {
+      "redirect_url": "redirectUrl"
+    },
+    "Clerk.Reverification.Level": {
+      "first_factor": "firstFactor",
+      "multi_factor": "multiFactor",
+      "second_factor": "secondFactor"
+    },
+    "Clerk.Reverification.Object": {
+      "reverification": "reverification"
+    },
+    "Clerk.Reverification.Status": {
+      "complete": "complete",
+      "needs_first_factor": "needsFirstFactor",
+      "needs_second_factor": "needsSecondFactor"
+    },
+    "Clerk.RevokedClient.Object": {
+      "client": "client"
+    },
+    "Clerk.RevokedClientSession.Object": {
+      "session": "session"
+    },
+    "Clerk.RevokedClientSession.Status": {
+      "abandoned": "abandoned",
+      "active": "active",
+      "ended": "ended",
+      "expired": "expired",
+      "removed": "removed",
+      "replaced": "replaced",
+      "revoked": "revoked"
+    },
+    "Clerk.Role.Object": {
+      "role": "role"
+    },
+    "Clerk.RoleSet.CreatorRole.Object": {
+      "role_set_item": "roleSetItem"
+    },
+    "Clerk.RoleSet.DefaultRole.Object": {
+      "role_set_item": "roleSetItem"
+    },
+    "Clerk.RoleSet.Object": {
+      "role_set": "roleSet"
+    },
+    "Clerk.RoleSet.RoleSetMigration.Object": {
+      "role_set_migration": "roleSetMigration"
+    },
+    "Clerk.RoleSet.TypeValue": {
+      "custom": "custom",
+      "initial": "initial"
+    },
+    "Clerk.RoleSetItem.Object": {
+      "role_set_item": "roleSetItem"
+    },
+    "Clerk.SAMLAccount.Object": {
+      "saml_account": "samlAccount"
+    },
+    "Clerk.SAMLAccount.Verification": {
+      "verification_saml": "verificationSaml",
+      "verification_ticket": "verificationTicket"
+    },
+    "Clerk.SAMLConnection.Object": {
+      "saml_connection": "samlConnection"
+    },
+    "Clerk.SAMLConnectionLoginHint.Mode": {
+      "custom_attribute": "customAttribute",
+      "email_address": "emailAddress",
+      "off": "off"
+    },
+    "Clerk.SCIMDirectory.Object": {
+      "scim_directory": "scimDirectory"
+    },
+    "Clerk.SCIMGroupRoleMapping.Object": {
+      "scim_group_role_mapping": "scimGroupRoleMapping"
+    },
+    "Clerk.SSOBypassAllowlistUser.Object": {
+      "sso_bypass_allowlist_user": "ssoBypassAllowlistUser"
+    },
+    "Clerk.Session.Object": {
+      "session": "session"
+    },
+    "Clerk.Session.Status": {
+      "abandoned": "abandoned",
+      "active": "active",
+      "ended": "ended",
+      "expired": "expired",
+      "pending": "pending",
+      "removed": "removed",
+      "replaced": "replaced",
+      "revoked": "revoked"
+    },
+    "Clerk.SessionRefresh": {
+      "Cookies": "cookies",
+      "Token": "token"
+    },
+    "Clerk.SignInToken.Object": {
+      "sign_in_token": "signInToken"
+    },
+    "Clerk.SignInToken.Status": {
+      "accepted": "accepted",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.SignUp.Object": {
+      "sign_up_attempt": "signUpAttempt"
+    },
+    "Clerk.SignUp.Status": {
+      "abandoned": "abandoned",
+      "complete": "complete",
+      "missing_requirements": "missingRequirements"
+    },
+    "Clerk.SignUpVerification.NextAction": {
+      "needs_attempt": "needsAttempt",
+      "needs_prepare": "needsPrepare"
+    },
+    "Clerk.SigningKey.Algorithm": {
+      "ES256": "es256",
+      "EdDSA": "edDsa",
+      "RS256": "rs256"
+    },
+    "Clerk.SigningKey.Object": {
+      "signing_key": "signingKey"
+    },
+    "Clerk.SigningKey.Status": {
+      "revoked": "revoked",
+      "signing": "signing",
+      "verify_only": "verifyOnly"
+    },
+    "Clerk.TestingToken.Object": {
+      "testing_token": "testingToken"
+    },
+    "Clerk.Token.Object": {
+      "token": "token"
+    },
+    "Clerk.TotalCount.Object": {
+      "total_count": "totalCount"
+    },
+    "Clerk.TrustedDevice.Algorithm": {
+      "ES256": "es256"
+    },
+    "Clerk.TrustedDevice.Object": {
+      "trusted_device": "trustedDevice"
+    },
+    "Clerk.TrustedDevice.Platform": {
+      "android": "android",
+      "ios": "ios"
+    },
+    "Clerk.TrustedDevice.Status": {
+      "active": "active",
+      "revoked": "revoked"
+    },
+    "Clerk.User.Object": {
+      "user": "user"
+    },
+    "Clerk.VerificationAdmin.Status": {
+      "verified": "verified"
+    },
+    "Clerk.VerificationAdmin.Strategy": {
+      "admin": "admin"
+    },
+    "Clerk.VerificationEmailLink.Status": {
+      "expired": "expired",
+      "failed": "failed",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationEmailLink.Strategy": {
+      "email_link": "emailLink"
+    },
+    "Clerk.VerificationFromOauth.Status": {
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationGoogleOneTap.Status": {
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationGoogleOneTap.Strategy": {
+      "google_one_tap": "googleOneTap"
+    },
+    "Clerk.VerificationOauth.Status": {
+      "expired": "expired",
+      "failed": "failed",
+      "transferable": "transferable",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationOtp.Status": {
+      "expired": "expired",
+      "failed": "failed",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationOtp.Strategy": {
+      "email_code": "emailCode",
+      "phone_code": "phoneCode",
+      "reset_password_email_code": "resetPasswordEmailCode"
+    },
+    "Clerk.VerificationPasskey.Status": {
+      "verified": "verified"
+    },
+    "Clerk.VerificationPasskey.Strategy": {
+      "passkey": "passkey"
+    },
+    "Clerk.VerificationSaml.Status": {
+      "expired": "expired",
+      "failed": "failed",
+      "transferable": "transferable",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationSaml.Strategy": {
+      "saml": "saml"
+    },
+    "Clerk.VerificationScim.Status": {
+      "verified": "verified"
+    },
+    "Clerk.VerificationScim.Strategy": {
+      "scim": "scim"
+    },
+    "Clerk.VerificationTicket.Status": {
+      "expired": "expired",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationTicket.Strategy": {
+      "ticket": "ticket"
+    },
+    "Clerk.VerificationWeb3.Status": {
+      "expired": "expired",
+      "failed": "failed",
+      "unverified": "unverified",
+      "verified": "verified"
+    },
+    "Clerk.VerificationWeb3.Strategy": {
+      "web3_base_signature": "web3BaseSignature",
+      "web3_coinbase_wallet_signature": "web3CoinbaseWalletSignature",
+      "web3_metamask_signature": "web3MetamaskSignature",
+      "web3_okx_wallet_signature": "web3OkxWalletSignature",
+      "web3_solana_signature": "web3SolanaSignature"
+    },
+    "Clerk.WaitlistEntry.Invitation.Object": {
+      "invitation": "invitation"
+    },
+    "Clerk.WaitlistEntry.Invitation.Status": {
+      "accepted": "accepted",
+      "expired": "expired",
+      "pending": "pending",
+      "revoked": "revoked"
+    },
+    "Clerk.WaitlistEntry.Object": {
+      "waitlist_entry": "waitlistEntry"
+    },
+    "Clerk.WaitlistEntry.Status": {
+      "completed": "completed",
+      "invited": "invited",
+      "pending": "pending",
+      "rejected": "rejected"
+    },
+    "Clerk.Web3Wallet.Object": {
+      "web3_wallet": "web3Wallet"
+    },
+    "Clerk.Web3Wallet.Verification": {
+      "verification_admin": "verificationAdmin",
+      "verification_web3": "verificationWeb3"
+    }
+  },
+  "nested": [
+    "Clerk.API.ActorTokens.Request.Create",
+    "Clerk.API.ActorTokens.Request.Create.Actor",
+    "Clerk.API.AdminPortalLinkTokens.Reply.Create",
+    "Clerk.API.AdminPortalLinkTokens.Reply.Create.Object",
+    "Clerk.API.AdminPortalLinkTokens.Reply.Revoke",
+    "Clerk.API.AdminPortalLinkTokens.Reply.Revoke.Object",
+    "Clerk.API.AdminPortalLinkTokens.Request.Create",
+    "Clerk.API.AdminPortalLinkTokens.Request.Revoke",
+    "Clerk.API.Agents.Tasks.Request.Create",
+    "Clerk.API.Agents.Tasks.Request.Create.OnBehalfOf",
+    "Clerk.API.Agents.Tasks.Request.Create.Permissions",
+    "Clerk.API.AllowlistIdentifiers.Request.Create",
+    "Clerk.API.AllowlistIdentifiers.Request.ListQuery",
+    "Clerk.API.ApiKeys.Reply.Create",
+    "Clerk.API.ApiKeys.Reply.Create.Object",
+    "Clerk.API.ApiKeys.Reply.Delete",
+    "Clerk.API.ApiKeys.Reply.Delete.Deleted",
+    "Clerk.API.ApiKeys.Reply.Delete.Object",
+    "Clerk.API.ApiKeys.Reply.Get",
+    "Clerk.API.ApiKeys.Reply.Get.Object",
+    "Clerk.API.ApiKeys.Reply.List",
+    "Clerk.API.ApiKeys.Reply.List.Data",
+    "Clerk.API.ApiKeys.Reply.List.Data.Object",
+    "Clerk.API.ApiKeys.Reply.Revoke",
+    "Clerk.API.ApiKeys.Reply.Revoke.Object",
+    "Clerk.API.ApiKeys.Reply.Update",
+    "Clerk.API.ApiKeys.Reply.Update.Object",
+    "Clerk.API.ApiKeys.Request.Create",
+    "Clerk.API.ApiKeys.Request.ListQuery",
+    "Clerk.API.ApiKeys.Request.ListQuery.IncludeInvalid",
+    "Clerk.API.ApiKeys.Request.Revoke",
+    "Clerk.API.ApiKeys.Request.Update",
+    "Clerk.API.ApiKeys.Secret.Reply.Get",
+    "Clerk.API.ApiKeys.Verify.Reply.Create",
+    "Clerk.API.ApiKeys.Verify.Reply.Create.Object",
+    "Clerk.API.ApiKeys.Verify.Request.Create",
+    "Clerk.API.BetaFeatures.Domain.Request.Update",
+    "Clerk.API.BetaFeatures.InstanceSettings.Reply.Update",
+    "Clerk.API.BetaFeatures.InstanceSettings.Request.Update",
+    "Clerk.API.Billing.Plans.Request.ListQuery",
+    "Clerk.API.Billing.Plans.Request.ListQuery.PayerType",
+    "Clerk.API.Billing.Prices.Request.Create",
+    "Clerk.API.Billing.Prices.Request.Create.SupportedBillingPeriods",
+    "Clerk.API.Billing.Prices.Request.ListQuery",
+    "Clerk.API.Billing.Statements.PaymentAttempts.Request.ListQuery",
+    "Clerk.API.Billing.Statements.Request.ListQuery",
+    "Clerk.API.Billing.SubscriptionItems.Discounts.Request.Create",
+    "Clerk.API.Billing.SubscriptionItems.Request.CancelQuery",
+    "Clerk.API.Billing.SubscriptionItems.Request.ExtendFreeTrial",
+    "Clerk.API.Billing.SubscriptionItems.Request.ListQuery",
+    "Clerk.API.Billing.SubscriptionItems.Request.ListQuery.PayerType",
+    "Clerk.API.Billing.SubscriptionItems.Request.ListQuery.Status",
+    "Clerk.API.Billing.SubscriptionItems.Request.PriceTransition",
+    "Clerk.API.BlocklistIdentifiers.Request.Create",
+    "Clerk.API.Clients.Request.ListQuery",
+    "Clerk.API.Clients.Verify.Request.Create",
+    "Clerk.API.Directories.GroupRoleMappings.Reply.Delete",
+    "Clerk.API.Directories.GroupRoleMappings.Reply.Delete.Deleted",
+    "Clerk.API.Directories.GroupRoleMappings.Reply.Delete.Object",
+    "Clerk.API.Directories.GroupRoleMappings.Reply.List",
+    "Clerk.API.Directories.GroupRoleMappings.Reply.Replace",
+    "Clerk.API.Directories.GroupRoleMappings.Request.Create",
+    "Clerk.API.Directories.GroupRoleMappings.Request.Replace",
+    "Clerk.API.Directories.GroupRoleMappings.Request.Replace.Mappings",
+    "Clerk.API.Directories.Groups.Members.Reply.List",
+    "Clerk.API.Directories.Groups.Members.Reply.List.Cursor",
+    "Clerk.API.Directories.Groups.Members.Request.ListQuery",
+    "Clerk.API.Directories.Groups.Reply.List",
+    "Clerk.API.Directories.Groups.Reply.List.Cursor",
+    "Clerk.API.Directories.Groups.Request.ListQuery",
+    "Clerk.API.Directories.Reply.List",
+    "Clerk.API.Directories.Request.Create",
+    "Clerk.API.Directories.Request.Create.GroupRoleMappings",
+    "Clerk.API.Directories.Request.ListQuery",
+    "Clerk.API.Directories.Request.Update",
+    "Clerk.API.Directories.Request.Update.CustomAttributes",
+    "Clerk.API.Domains.Request.Create",
+    "Clerk.API.Domains.Request.Update",
+    "Clerk.API.EmailAddresses.Reply.AttemptVerification",
+    "Clerk.API.EmailAddresses.Reply.PrepareVerification",
+    "Clerk.API.EmailAddresses.Request.AttemptVerification",
+    "Clerk.API.EmailAddresses.Request.Create",
+    "Clerk.API.EmailAddresses.Request.Update",
+    "Clerk.API.EnterpriseConnections.Request.Create",
+    "Clerk.API.EnterpriseConnections.Request.Create.CustomAttributes",
+    "Clerk.API.EnterpriseConnections.Request.Create.Oidc",
+    "Clerk.API.EnterpriseConnections.Request.Create.Provider",
+    "Clerk.API.EnterpriseConnections.Request.Create.Saml",
+    "Clerk.API.EnterpriseConnections.Request.Create.Saml.AttributeMapping",
+    "Clerk.API.EnterpriseConnections.Request.Create.Saml.LoginHint",
+    "Clerk.API.EnterpriseConnections.Request.Create.Saml.LoginHint.Mode",
+    "Clerk.API.EnterpriseConnections.Request.ListQuery",
+    "Clerk.API.EnterpriseConnections.Request.Update",
+    "Clerk.API.EnterpriseConnections.Request.Update.CustomAttributes",
+    "Clerk.API.EnterpriseConnections.Request.Update.Oidc",
+    "Clerk.API.EnterpriseConnections.Request.Update.Saml",
+    "Clerk.API.EnterpriseConnections.Request.Update.Saml.AttributeMapping",
+    "Clerk.API.EnterpriseConnections.Request.Update.Saml.LoginHint",
+    "Clerk.API.EnterpriseConnections.Request.Update.Saml.LoginHint.Mode",
+    "Clerk.API.EnterpriseConnections.TestRuns.Request.ListQuery",
+    "Clerk.API.EnterpriseConnections.TestRuns.Request.ListQuery.Status",
+    "Clerk.API.Instance.ChangeDomain.Request.Create",
+    "Clerk.API.Instance.Communication.Request.Update",
+    "Clerk.API.Instance.OauthApplicationSettings.Request.Update",
+    "Clerk.API.Instance.OrganizationSettings.Request.Update",
+    "Clerk.API.Instance.Protect.Request.Update",
+    "Clerk.API.Instance.Request.Update",
+    "Clerk.API.Instance.Request.Update.PreferredSignInStrategyWhenPasswordRequired",
+    "Clerk.API.Instance.Restrictions.Request.Update",
+    "Clerk.API.Invitations.Bulk.Request.CreateBody",
+    "Clerk.API.Invitations.Bulk.Request.CreateBody.TemplateSlug",
+    "Clerk.API.Invitations.Reply.Revoke",
+    "Clerk.API.Invitations.Reply.Revoke.Object",
+    "Clerk.API.Invitations.Reply.Revoke.Status",
+    "Clerk.API.Invitations.Request.Create",
+    "Clerk.API.Invitations.Request.Create.TemplateSlug",
+    "Clerk.API.Invitations.Request.ListQuery",
+    "Clerk.API.Invitations.Request.ListQuery.Status",
+    "Clerk.API.JwtTemplates.Request.Create",
+    "Clerk.API.JwtTemplates.Request.ListQuery",
+    "Clerk.API.JwtTemplates.Request.Update",
+    "Clerk.API.Logs.Groups.Events.Reply.List",
+    "Clerk.API.Logs.Groups.Events.Reply.List.Cursor",
+    "Clerk.API.Logs.Groups.Events.Reply.List.Cursor.NextPageStatus",
+    "Clerk.API.Logs.Groups.Events.Reply.List.Data",
+    "Clerk.API.Logs.Groups.Events.Request.ListQuery",
+    "Clerk.API.Logs.Reply.List",
+    "Clerk.API.Logs.Reply.List.Cursor",
+    "Clerk.API.Logs.Reply.List.Cursor.NextPageStatus",
+    "Clerk.API.Logs.Reply.List.Data",
+    "Clerk.API.Logs.Request.ListQuery",
+    "Clerk.API.Logs.Request.ListQuery.FilterMatch",
+    "Clerk.API.Logs.Request.ListQuery.View",
+    "Clerk.API.Logs.Schemas.Request.GetQuery",
+    "Clerk.API.M2mTokens.Reply.Create",
+    "Clerk.API.M2mTokens.Reply.Create.Object",
+    "Clerk.API.M2mTokens.Reply.List",
+    "Clerk.API.M2mTokens.Reply.List.M2mTokens",
+    "Clerk.API.M2mTokens.Reply.List.M2mTokens.Object",
+    "Clerk.API.M2mTokens.Reply.Revoke",
+    "Clerk.API.M2mTokens.Reply.Revoke.Object",
+    "Clerk.API.M2mTokens.Request.Create",
+    "Clerk.API.M2mTokens.Request.Create.TokenFormat",
+    "Clerk.API.M2mTokens.Request.ListQuery",
+    "Clerk.API.M2mTokens.Request.Revoke",
+    "Clerk.API.M2mTokens.Verify.Reply.Create",
+    "Clerk.API.M2mTokens.Verify.Reply.Create.Object",
+    "Clerk.API.M2mTokens.Verify.Request.Create",
+    "Clerk.API.Machines.Reply.Create",
+    "Clerk.API.Machines.Reply.Create.Object",
+    "Clerk.API.Machines.Reply.Delete",
+    "Clerk.API.Machines.Reply.Delete.Deleted",
+    "Clerk.API.Machines.Reply.Delete.Object",
+    "Clerk.API.Machines.Reply.List",
+    "Clerk.API.Machines.Request.Create",
+    "Clerk.API.Machines.Request.ListQuery",
+    "Clerk.API.Machines.Request.Update",
+    "Clerk.API.Machines.Scopes.Reply.Delete",
+    "Clerk.API.Machines.Scopes.Reply.Delete.Deleted",
+    "Clerk.API.Machines.Scopes.Reply.Delete.Object",
+    "Clerk.API.Machines.Scopes.Request.Create",
+    "Clerk.API.Machines.SecretKey.Reply.Get",
+    "Clerk.API.Machines.SecretKey.Reply.Get.Object",
+    "Clerk.API.Machines.SecretKey.Rotate.Reply.Create",
+    "Clerk.API.Machines.SecretKey.Rotate.Reply.Create.Object",
+    "Clerk.API.Machines.SecretKey.Rotate.Request.Create",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.Active",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.Active.ActiveValue",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.ClerkIdpOauthAccessToken",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.ClerkIdpOauthAccessToken.Act",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.ClerkIdpOauthAccessToken.Act.ActValue",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.ClerkIdpOauthAccessToken.GrantedOrgs",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Reply.Create.ClerkIdpOauthAccessToken.Object",
+    "Clerk.API.OauthApplications.AccessTokens.Verify.Request.Create",
+    "Clerk.API.OauthApplications.Logo.Request.Replace",
+    "Clerk.API.OauthApplications.Logo.Request.Replace.Values",
+    "Clerk.API.OauthApplications.Request.Create",
+    "Clerk.API.OauthApplications.Request.ListQuery",
+    "Clerk.API.OauthApplications.Request.RevokeToken",
+    "Clerk.API.OauthApplications.Request.Update",
+    "Clerk.API.OrganizationDomains.Request.ListQuery",
+    "Clerk.API.OrganizationDomains.Request.ListQuery.Verified",
+    "Clerk.API.OrganizationInvitations.Request.ListQuery",
+    "Clerk.API.OrganizationInvitations.Request.ListQuery.Status",
+    "Clerk.API.OrganizationMemberships.Request.ListQuery",
+    "Clerk.API.OrganizationPermissions.Request.Create",
+    "Clerk.API.OrganizationPermissions.Request.ListQuery",
+    "Clerk.API.OrganizationPermissions.Request.Update",
+    "Clerk.API.OrganizationRoles.Request.Create",
+    "Clerk.API.OrganizationRoles.Request.ListQuery",
+    "Clerk.API.OrganizationRoles.Request.Update",
+    "Clerk.API.Organizations.Billing.Credits.Request.Create",
+    "Clerk.API.Organizations.Billing.Credits.Request.Create.Action",
+    "Clerk.API.Organizations.Domains.Request.Create",
+    "Clerk.API.Organizations.Domains.Request.ListQuery",
+    "Clerk.API.Organizations.Domains.Request.Update",
+    "Clerk.API.Organizations.Invitations.Bulk.Request.CreateBody",
+    "Clerk.API.Organizations.Invitations.Pending.Request.ListQuery",
+    "Clerk.API.Organizations.Invitations.Request.Create",
+    "Clerk.API.Organizations.Invitations.Request.ListQuery",
+    "Clerk.API.Organizations.Invitations.Request.ListQuery.Status",
+    "Clerk.API.Organizations.Invitations.Request.Revoke",
+    "Clerk.API.Organizations.Logo.Request.Replace",
+    "Clerk.API.Organizations.Logo.Request.Replace.Values",
+    "Clerk.API.Organizations.Memberships.Metadata.Request.Update",
+    "Clerk.API.Organizations.Memberships.Request.Create",
+    "Clerk.API.Organizations.Memberships.Request.ListQuery",
+    "Clerk.API.Organizations.Memberships.Request.Update",
+    "Clerk.API.Organizations.Metadata.Request.Replace",
+    "Clerk.API.Organizations.Metadata.Request.Update",
+    "Clerk.API.Organizations.Reply.List",
+    "Clerk.API.Organizations.Request.Create",
+    "Clerk.API.Organizations.Request.GetQuery",
+    "Clerk.API.Organizations.Request.ListQuery",
+    "Clerk.API.Organizations.Request.ListQuery.Pagination",
+    "Clerk.API.Organizations.Request.Update",
+    "Clerk.API.PhoneNumbers.Reply.AttemptVerification",
+    "Clerk.API.PhoneNumbers.Reply.PrepareVerification",
+    "Clerk.API.PhoneNumbers.Request.AttemptVerification",
+    "Clerk.API.PhoneNumbers.Request.Create",
+    "Clerk.API.PhoneNumbers.Request.Update",
+    "Clerk.API.ProxyChecks.Request.Create",
+    "Clerk.API.Public.Interstitial.Request.GetQuery",
+    "Clerk.API.RedirectUrls.Request.Create",
+    "Clerk.API.RedirectUrls.Request.ListQuery",
+    "Clerk.API.RoleSets.Request.Create",
+    "Clerk.API.RoleSets.Request.Create.TypeValue",
+    "Clerk.API.RoleSets.Request.ListQuery",
+    "Clerk.API.RoleSets.Request.Replace",
+    "Clerk.API.RoleSets.Request.Update",
+    "Clerk.API.RoleSets.Roles.Replace.Request.Create",
+    "Clerk.API.RoleSets.Roles.Request.Add",
+    "Clerk.API.SamlConnections.Request.Create",
+    "Clerk.API.SamlConnections.Request.Create.AttributeMapping",
+    "Clerk.API.SamlConnections.Request.Create.LoginHint",
+    "Clerk.API.SamlConnections.Request.Create.LoginHint.Mode",
+    "Clerk.API.SamlConnections.Request.Create.Provider",
+    "Clerk.API.SamlConnections.Request.ListQuery",
+    "Clerk.API.SamlConnections.Request.Update",
+    "Clerk.API.SamlConnections.Request.Update.AttributeMapping",
+    "Clerk.API.SamlConnections.Request.Update.LoginHint",
+    "Clerk.API.SamlConnections.Request.Update.LoginHint.Mode",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.Delete",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.Delete.Deleted",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.Delete.Object",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.List",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Reply.Replace",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Request.Create",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Request.Replace",
+    "Clerk.API.ScimDirectories.GroupRoleMappings.Request.Replace.Mappings",
+    "Clerk.API.ScimDirectories.Reply.List",
+    "Clerk.API.ScimDirectories.Request.Create",
+    "Clerk.API.ScimDirectories.Request.Create.GroupRoleMappings",
+    "Clerk.API.ScimDirectories.Request.ListQuery",
+    "Clerk.API.ScimDirectories.Request.Update",
+    "Clerk.API.ScimDirectories.Request.Update.CustomAttributes",
+    "Clerk.API.Sessions.Request.Create",
+    "Clerk.API.Sessions.Request.ListQuery",
+    "Clerk.API.Sessions.Request.ListQuery.Status",
+    "Clerk.API.Sessions.Request.Refresh",
+    "Clerk.API.Sessions.Request.Refresh.Format",
+    "Clerk.API.Sessions.Request.Revoke",
+    "Clerk.API.Sessions.Request.Update",
+    "Clerk.API.Sessions.Tokens.Reply.CreateSessionIdRequest",
+    "Clerk.API.Sessions.Tokens.Reply.CreateSessionIdTemplateName",
+    "Clerk.API.Sessions.Tokens.Request.CreateSessionIdRequest",
+    "Clerk.API.Sessions.Tokens.Request.CreateSessionIdTemplateName",
+    "Clerk.API.SignInTokens.Request.Create",
+    "Clerk.API.SignInTokens.Request.Create.SecondFactorVerification",
+    "Clerk.API.SignUps.Request.Update",
+    "Clerk.API.SigningKeys.Request.ListQuery",
+    "Clerk.API.SsoBypassAllowlistUsers.Request.Create",
+    "Clerk.API.SsoBypassAllowlistUsers.Request.ListQuery",
+    "Clerk.API.Templates.Request.ListQuery",
+    "Clerk.API.Templates.Request.Preview",
+    "Clerk.API.Templates.Request.ToggleDelivery",
+    "Clerk.API.Templates.Request.Upsert",
+    "Clerk.API.Users.BackupCode.Reply.Delete",
+    "Clerk.API.Users.Ban.Request.Create",
+    "Clerk.API.Users.Billing.Credits.Request.Create",
+    "Clerk.API.Users.Billing.Credits.Request.Create.Action",
+    "Clerk.API.Users.BiometricCredentials.Reply.List",
+    "Clerk.API.Users.Count.Request.GetQuery",
+    "Clerk.API.Users.EmailAddress.Request.Replace",
+    "Clerk.API.Users.EmailAddress.Request.Replace.IdentificationStatus",
+    "Clerk.API.Users.Metadata.Request.Replace",
+    "Clerk.API.Users.Metadata.Request.Update",
+    "Clerk.API.Users.Mfa.Reply.Delete",
+    "Clerk.API.Users.OauthAccessTokens.Reply.List",
+    "Clerk.API.Users.OauthAccessTokens.Reply.List.Object",
+    "Clerk.API.Users.OauthAccessTokens.Request.ListQuery",
+    "Clerk.API.Users.OrganizationInvitations.Request.ListQuery",
+    "Clerk.API.Users.OrganizationInvitations.Request.ListQuery.Status",
+    "Clerk.API.Users.OrganizationMemberships.Request.ListQuery",
+    "Clerk.API.Users.Password.SetCompromised.Request.Create",
+    "Clerk.API.Users.PhoneNumber.Request.Replace",
+    "Clerk.API.Users.PhoneNumber.Request.Replace.IdentificationStatus",
+    "Clerk.API.Users.ProfileImage.Request.Create",
+    "Clerk.API.Users.ProfileImage.Request.Create.Values",
+    "Clerk.API.Users.Reply.List",
+    "Clerk.API.Users.Reply.Merge",
+    "Clerk.API.Users.Reply.VerifyPassword",
+    "Clerk.API.Users.Reply.VerifyTotp",
+    "Clerk.API.Users.Reply.VerifyTotp.CodeType",
+    "Clerk.API.Users.Request.Create",
+    "Clerk.API.Users.Request.Create.EmailAddressIdentificationStatus",
+    "Clerk.API.Users.Request.Create.PhoneNumberIdentificationStatus",
+    "Clerk.API.Users.Request.GetQuery",
+    "Clerk.API.Users.Request.ListQuery",
+    "Clerk.API.Users.Request.ListQuery.Pagination",
+    "Clerk.API.Users.Request.ListQuery.RemainingCount",
+    "Clerk.API.Users.Request.Merge",
+    "Clerk.API.Users.Request.RemovePassword",
+    "Clerk.API.Users.Request.Update",
+    "Clerk.API.Users.Request.VerifyPassword",
+    "Clerk.API.Users.Request.VerifyTotp",
+    "Clerk.API.Users.Totp.Reply.Delete",
+    "Clerk.API.Users.TrustedDevices.Reply.List",
+    "Clerk.API.Users.Unban.Request.Create",
+    "Clerk.API.WaitlistEntries.Bulk.Request.CreateBody",
+    "Clerk.API.WaitlistEntries.Reply.List",
+    "Clerk.API.WaitlistEntries.Request.Create",
+    "Clerk.API.WaitlistEntries.Request.Invite",
+    "Clerk.API.WaitlistEntries.Request.ListQuery",
+    "Clerk.API.WaitlistEntries.Request.ListQuery.Status",
+    "Clerk.ActorToken.Object",
+    "Clerk.ActorToken.Status",
+    "Clerk.AgentTask.Object",
+    "Clerk.AllowlistIdentifier.IdentifierType",
+    "Clerk.BillingPaymentAttempt.Object",
+    "Clerk.BillingPaymentAttempt.Status",
+    "Clerk.BillingPaymentAttempt.Totals",
+    "Clerk.BillingPaymentAttempt.Totals.Credits",
+    "Clerk.BillingPaymentAttempt.Totals.Credits.Payer",
+    "Clerk.BillingPaymentAttempt.Totals.Credits.Proration",
+    "Clerk.BillingPaymentAttempt.Totals.Discounts",
+    "Clerk.BillingPaymentAttempt.Totals.Discounts.Proration",
+    "Clerk.BillingPlan.AnnualFee",
+    "Clerk.BillingPlan.AnnualMonthlyFee",
+    "Clerk.BillingPlan.Fee",
+    "Clerk.BillingPlan.Object",
+    "Clerk.BillingPlanFeature.Object",
+    "Clerk.BillingPriceResponse.AnnualMonthlyFee",
+    "Clerk.BillingPriceResponse.Fee",
+    "Clerk.BillingPriceResponse.Object",
+    "Clerk.BillingPriceResponse.SupportedBillingPeriods",
+    "Clerk.BillingStatement.Groups",
+    "Clerk.BillingStatement.Groups.Object",
+    "Clerk.BillingStatement.Object",
+    "Clerk.BillingStatement.Status",
+    "Clerk.BillingStatement.Totals",
+    "Clerk.BillingSubscriptionItem.Amount",
+    "Clerk.BillingSubscriptionItem.Credit",
+    "Clerk.BillingSubscriptionItem.Credit.Amount",
+    "Clerk.BillingSubscriptionItem.LifetimePaid",
+    "Clerk.BillingSubscriptionItem.NextInvoice",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Amount",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Totals",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Totals.Credits",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Totals.Credits.Payer",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Totals.Credits.Proration",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Totals.Discounts",
+    "Clerk.BillingSubscriptionItem.NextInvoice.Totals.Discounts.Proration",
+    "Clerk.BillingSubscriptionItem.NextPayment",
+    "Clerk.BillingSubscriptionItem.NextPayment.Amount",
+    "Clerk.BillingSubscriptionItem.NextPayment.Totals",
+    "Clerk.BillingSubscriptionItem.NextPayment.Totals.Credits",
+    "Clerk.BillingSubscriptionItem.NextPayment.Totals.Credits.Payer",
+    "Clerk.BillingSubscriptionItem.NextPayment.Totals.Credits.Proration",
+    "Clerk.BillingSubscriptionItem.NextPayment.Totals.Discounts",
+    "Clerk.BillingSubscriptionItem.NextPayment.Totals.Discounts.Proration",
+    "Clerk.BillingSubscriptionItem.Object",
+    "Clerk.BillingSubscriptionItem.Payer",
+    "Clerk.BillingSubscriptionItem.Payer.Object",
+    "Clerk.BillingSubscriptionItem.PaymentSource",
+    "Clerk.BillingSubscriptionItem.PaymentSource.Object",
+    "Clerk.BillingSubscriptionItem.PaymentSource.PaymentMethod",
+    "Clerk.BillingSubscriptionItem.PaymentSource.Status",
+    "Clerk.BillingSubscriptionItem.Plan",
+    "Clerk.BillingSubscriptionItem.Plan.AnnualFee",
+    "Clerk.BillingSubscriptionItem.Plan.AnnualMonthlyFee",
+    "Clerk.BillingSubscriptionItem.Plan.Fee",
+    "Clerk.BillingSubscriptionItem.Plan.Object",
+    "Clerk.BillingSubscriptionItem.PlanPeriod",
+    "Clerk.BillingSubscriptionItem.Status",
+    "Clerk.BiometricCredential.Algorithm",
+    "Clerk.BiometricCredential.Object",
+    "Clerk.BiometricCredential.Platform",
+    "Clerk.BiometricCredential.Status",
+    "Clerk.BlocklistIdentifier.IdentifierType",
+    "Clerk.Client.Object",
+    "Clerk.CommerceCreditBalanceResponse.Balance",
+    "Clerk.CommerceDiscountRedemptionResponse.Amount",
+    "Clerk.CommerceDiscountRedemptionResponse.AmountOff",
+    "Clerk.CommerceDiscountRedemptionResponse.Effect",
+    "Clerk.CommerceDiscountRedemptionResponse.Object",
+    "Clerk.CommerceDiscountRedemptionResponse.Source",
+    "Clerk.CommerceDiscountRedemptionResponse.Status",
+    "Clerk.CommercePayerResponse.Object",
+    "Clerk.CommercePaymentMethodResponse.Object",
+    "Clerk.CommercePaymentMethodResponse.PaymentType",
+    "Clerk.CommercePaymentMethodResponse.Status",
+    "Clerk.CommercePlan.AnnualFee",
+    "Clerk.CommercePlan.AnnualMonthlyFee",
+    "Clerk.CommercePlan.Fee",
+    "Clerk.CommercePlan.Object",
+    "Clerk.CommercePriceTransitionDetails.EffectiveMode",
+    "Clerk.CommercePriceTransitionDetails.ImmediateCharge",
+    "Clerk.CommercePriceTransitionDetails.PreviousSubscriptionItemStatus",
+    "Clerk.CommercePriceTransitionResponse.Object",
+    "Clerk.CommerceSubscription.Object",
+    "Clerk.CommerceSubscription.Status",
+    "Clerk.CommerceSubscriptionCreditResponse.Amount",
+    "Clerk.CommerceSubscriptionItem.Credits",
+    "Clerk.CommerceSubscriptionItem.Credits.Payer",
+    "Clerk.CommerceSubscriptionItem.Credits.Proration",
+    "Clerk.CommerceSubscriptionItem.NextPayment",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Amount",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Totals",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Totals.Credits",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Totals.Credits.Payer",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Totals.Credits.Proration",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Totals.Discounts",
+    "Clerk.CommerceSubscriptionItem.NextPayment.Totals.Discounts.Proration",
+    "Clerk.CommerceSubscriptionItem.Object",
+    "Clerk.CommerceSubscriptionItem.Plan",
+    "Clerk.CommerceSubscriptionItem.Plan.AnnualFee",
+    "Clerk.CommerceSubscriptionItem.Plan.AnnualMonthlyFee",
+    "Clerk.CommerceSubscriptionItem.Plan.Fee",
+    "Clerk.CommerceSubscriptionItem.Plan.Object",
+    "Clerk.CommerceSubscriptionItem.PlanPeriod",
+    "Clerk.CommerceSubscriptionItem.Seats",
+    "Clerk.CommerceSubscriptionItem.Status",
+    "Clerk.CommerceSubscriptionItem.Totals",
+    "Clerk.CommerceSubscriptionItem.Totals.Credits",
+    "Clerk.CommerceSubscriptionItem.Totals.Credits.Payer",
+    "Clerk.CommerceSubscriptionItem.Totals.Credits.Proration",
+    "Clerk.CommerceSubscriptionItem.Totals.Discounts",
+    "Clerk.CommerceSubscriptionItem.Totals.Discounts.Proration",
+    "Clerk.CommerceSubscriptionNextPayment.Totals",
+    "Clerk.CommerceSubscriptionNextPayment.Totals.Credits",
+    "Clerk.CommerceSubscriptionNextPayment.Totals.Credits.Payer",
+    "Clerk.CommerceSubscriptionNextPayment.Totals.Credits.Proration",
+    "Clerk.CommerceSubscriptionNextPayment.Totals.Discounts",
+    "Clerk.CommerceSubscriptionNextPayment.Totals.Discounts.Proration",
+    "Clerk.Cookies.Object",
+    "Clerk.DNSTarget.AutomationDisposition",
+    "Clerk.DNSTarget.RecordType",
+    "Clerk.Directory.CustomAttributes",
+    "Clerk.Directory.Object",
+    "Clerk.DirectoryGroup.Object",
+    "Clerk.DirectoryGroupMember.Object",
+    "Clerk.DirectoryGroupRoleMapping.Object",
+    "Clerk.Domain.Object",
+    "Clerk.EmailAddress.Object",
+    "Clerk.EmailAddress.Verification",
+    "Clerk.EnterpriseAccount.Object",
+    "Clerk.EnterpriseAccount.ProtocolValue",
+    "Clerk.EnterpriseAccount.Verification",
+    "Clerk.EnterpriseConnection.CustomAttributes",
+    "Clerk.EnterpriseConnection.OauthConfig",
+    "Clerk.EnterpriseConnection.Object",
+    "Clerk.EnterpriseConnection.SamlConnection",
+    "Clerk.EnterpriseConnection.SamlConnection.IdpCertificates",
+    "Clerk.EnterpriseConnection.SamlConnection.LoginHint",
+    "Clerk.EnterpriseConnection.SamlConnection.LoginHint.Mode",
+    "Clerk.EnterpriseConnectionTestRun.ConnectionType",
+    "Clerk.EnterpriseConnectionTestRun.Logs",
+    "Clerk.EnterpriseConnectionTestRun.Oauth",
+    "Clerk.EnterpriseConnectionTestRun.ParsedUserInfo",
+    "Clerk.EnterpriseConnectionTestRun.Saml",
+    "Clerk.EnterpriseConnectionTestRun.Status",
+    "Clerk.ExternalAccountWithVerification.Object",
+    "Clerk.ExternalAccountWithVerification.Verification",
+    "Clerk.FeatureResponse.Object",
+    "Clerk.Instance.Object",
+    "Clerk.InstanceCommunication.Object",
+    "Clerk.InstanceProtect.Object",
+    "Clerk.InstanceRestrictions.Object",
+    "Clerk.Invitation.Object",
+    "Clerk.Invitation.Status",
+    "Clerk.JWKS.Keys",
+    "Clerk.JWKSEcdsaPrivateKey.Kty",
+    "Clerk.JWKSEcdsaPublicKey.Kty",
+    "Clerk.JWKSEd25519PrivateKey.Crv",
+    "Clerk.JWKSEd25519PrivateKey.Kty",
+    "Clerk.JWKSEd25519PublicKey.Crv",
+    "Clerk.JWKSEd25519PublicKey.Kty",
+    "Clerk.JWKSRsaPrivateKey.Kty",
+    "Clerk.JWKSRsaPublicKey.Kty",
+    "Clerk.JWKSSymmetricKey.Kty",
+    "Clerk.JWTTemplate.Object",
+    "Clerk.Log.Impersonator",
+    "Clerk.LogGroup.FirstEvent",
+    "Clerk.LogGroup.FirstEvent.Impersonator",
+    "Clerk.LogGroup.Object",
+    "Clerk.LogSchemaField.TypeValue",
+    "Clerk.LogWithPayload.Impersonator",
+    "Clerk.Machine.Object",
+    "Clerk.MachineScope.Object",
+    "Clerk.MachineWithoutScopedMachines.Object",
+    "Clerk.OAuthApplication.ClientIdMetadataDocumentDetails",
+    "Clerk.OAuthApplication.ClientIdMetadataDocumentDetails.MetadataStatus",
+    "Clerk.OAuthApplication.ClientIdMetadataDocumentDetails.Status",
+    "Clerk.OAuthApplication.Object",
+    "Clerk.OAuthApplicationSettings.Object",
+    "Clerk.OAuthApplicationWithSecret.ClientIdMetadataDocumentDetails",
+    "Clerk.OAuthApplicationWithSecret.ClientIdMetadataDocumentDetails.MetadataStatus",
+    "Clerk.OAuthApplicationWithSecret.ClientIdMetadataDocumentDetails.Status",
+    "Clerk.OAuthApplicationWithSecret.Object",
+    "Clerk.Organization.Object",
+    "Clerk.OrganizationCursorPage.Cursor",
+    "Clerk.OrganizationDomain.AffiliationVerification",
+    "Clerk.OrganizationDomain.EnrollmentMode",
+    "Clerk.OrganizationDomain.Object",
+    "Clerk.OrganizationDomain.OwnershipVerification",
+    "Clerk.OrganizationDomain.PublicOrganizationData",
+    "Clerk.OrganizationDomain.Verification",
+    "Clerk.OrganizationInvitation.Object",
+    "Clerk.OrganizationInvitationWithPublicOrganizationData.Object",
+    "Clerk.OrganizationMembership.Object",
+    "Clerk.OrganizationMembership.Organization",
+    "Clerk.OrganizationMembership.Organization.Object",
+    "Clerk.OrganizationSettings.DomainsEnrollmentModes",
+    "Clerk.OrganizationSettings.Object",
+    "Clerk.OrganizationWithLogo.Object",
+    "Clerk.Passkey.Object",
+    "Clerk.Permission.Object",
+    "Clerk.PhoneNumber.Object",
+    "Clerk.PhoneNumber.Verification",
+    "Clerk.ProxyCheck.Object",
+    "Clerk.RedirectURL.Object",
+    "Clerk.Reverification.Level",
+    "Clerk.Reverification.Object",
+    "Clerk.Reverification.Status",
+    "Clerk.RevokedClient.Object",
+    "Clerk.RevokedClientSession.Object",
+    "Clerk.RevokedClientSession.Status",
+    "Clerk.Role.Object",
+    "Clerk.RoleSet.CreatorRole",
+    "Clerk.RoleSet.CreatorRole.Object",
+    "Clerk.RoleSet.DefaultRole",
+    "Clerk.RoleSet.DefaultRole.Object",
+    "Clerk.RoleSet.Object",
+    "Clerk.RoleSet.RoleSetMigration",
+    "Clerk.RoleSet.RoleSetMigration.Object",
+    "Clerk.RoleSet.TypeValue",
+    "Clerk.RoleSetItem.Object",
+    "Clerk.SAMLAccount.Object",
+    "Clerk.SAMLAccount.Verification",
+    "Clerk.SAMLConnection.IdpCertificates",
+    "Clerk.SAMLConnection.Object",
+    "Clerk.SAMLConnectionLoginHint.Mode",
+    "Clerk.SCIMDirectory.CustomAttributes",
+    "Clerk.SCIMDirectory.Object",
+    "Clerk.SCIMGroupRoleMapping.Object",
+    "Clerk.SCIMUserMetadata.Groups",
+    "Clerk.SSOBypassAllowlistUser.Object",
+    "Clerk.Session.Object",
+    "Clerk.Session.Status",
+    "Clerk.SignInToken.Object",
+    "Clerk.SignInToken.Status",
+    "Clerk.SignUp.Object",
+    "Clerk.SignUp.Status",
+    "Clerk.SignUpVerification.NextAction",
+    "Clerk.SigningKey.Algorithm",
+    "Clerk.SigningKey.Object",
+    "Clerk.SigningKey.Status",
+    "Clerk.TestingToken.Object",
+    "Clerk.Token.Object",
+    "Clerk.TotalCount.Object",
+    "Clerk.TrustedDevice.Algorithm",
+    "Clerk.TrustedDevice.Object",
+    "Clerk.TrustedDevice.Platform",
+    "Clerk.TrustedDevice.Status",
+    "Clerk.User.Directory",
+    "Clerk.User.Directory.Groups",
+    "Clerk.User.Object",
+    "Clerk.User.Scim",
+    "Clerk.User.Scim.Groups",
+    "Clerk.UserCursorPage.Cursor",
+    "Clerk.VerificationAdmin.Status",
+    "Clerk.VerificationAdmin.Strategy",
+    "Clerk.VerificationEmailLink.Status",
+    "Clerk.VerificationEmailLink.Strategy",
+    "Clerk.VerificationFromOauth.Status",
+    "Clerk.VerificationGoogleOneTap.Status",
+    "Clerk.VerificationGoogleOneTap.Strategy",
+    "Clerk.VerificationOauth.Status",
+    "Clerk.VerificationOtp.Status",
+    "Clerk.VerificationOtp.Strategy",
+    "Clerk.VerificationPasskey.Status",
+    "Clerk.VerificationPasskey.Strategy",
+    "Clerk.VerificationSaml.Status",
+    "Clerk.VerificationSaml.Strategy",
+    "Clerk.VerificationScim.Status",
+    "Clerk.VerificationScim.Strategy",
+    "Clerk.VerificationTicket.Status",
+    "Clerk.VerificationTicket.Strategy",
+    "Clerk.VerificationWeb3.Status",
+    "Clerk.VerificationWeb3.Strategy",
+    "Clerk.WaitlistEntry.Invitation",
+    "Clerk.WaitlistEntry.Invitation.Object",
+    "Clerk.WaitlistEntry.Invitation.Status",
+    "Clerk.WaitlistEntry.Object",
+    "Clerk.WaitlistEntry.Status",
+    "Clerk.Web3Wallet.Object",
+    "Clerk.Web3Wallet.Verification"
+  ],
+  "operations": {
+    "DELETE /allowlist_identifiers/{identifier_id}": "allowlistIdentifiers.delete(identifierId:)",
+    "DELETE /api_keys/{apiKeyID}": "apiKeys.delete(apiKeyId:)",
+    "DELETE /billing/subscription_items/{subscription_item_id}": "billing.subscriptionItems.cancel(subscriptionItemId:_:)",
+    "DELETE /billing/subscription_items/{subscription_item_id}/discounts/{discount_id}": "billing.subscriptionItems.discounts.delete(subscriptionItemId:discountId:)",
+    "DELETE /blocklist_identifiers/{identifier_id}": "blocklistIdentifiers.delete(identifierId:)",
+    "DELETE /directories/{directory_id}": "directories.delete(directoryId:)",
+    "DELETE /directories/{directory_id}/group_role_mappings/{mapping_id}": "directories.groupRoleMappings.delete(directoryId:mappingId:)",
+    "DELETE /domains/{domain_id}": "domains.delete(domainId:)",
+    "DELETE /email_addresses/{email_address_id}": "emailAddresses.delete(emailAddressId:)",
+    "DELETE /enterprise_connections/{enterprise_connection_id}": "enterpriseConnections.delete(enterpriseConnectionId:)",
+    "DELETE /invitations/{invitation_id}": "invitations.delete(invitationId:)",
+    "DELETE /jwt_templates/{template_id}": "jwtTemplates.delete(templateId:)",
+    "DELETE /machines/{machine_id}": "machines.delete(machineId:)",
+    "DELETE /machines/{machine_id}/scopes/{other_machine_id}": "machines.scopes.delete(machineId:otherMachineId:)",
+    "DELETE /oauth_applications/{oauth_application_id}": "oauthApplications.delete(oauthApplicationId:)",
+    "DELETE /organization_permissions/{permission_id}": "organizationPermissions.delete(permissionId:)",
+    "DELETE /organization_roles/{organization_role_id}": "organizationRoles.delete(organizationRoleId:)",
+    "DELETE /organization_roles/{organization_role_id}/permissions/{permission_id}": "organizationRoles.permissions.remove(organizationRoleId:permissionId:)",
+    "DELETE /organizations/{organization_id}": "organizations.delete(organizationId:)",
+    "DELETE /organizations/{organization_id}/domains/{domain_id}": "organizations.domains.delete(organizationId:domainId:)",
+    "DELETE /organizations/{organization_id}/logo": "organizations.logo.delete(organizationId:)",
+    "DELETE /organizations/{organization_id}/memberships/{user_id}": "organizations.memberships.delete(organizationId:userId:)",
+    "DELETE /phone_numbers/{phone_number_id}": "phoneNumbers.delete(phoneNumberId:)",
+    "DELETE /redirect_urls/{id}": "redirectUrls.delete(id:)",
+    "DELETE /saml_connections/{saml_connection_id}": "samlConnections.delete(samlConnectionId:)",
+    "DELETE /scim_directories/{scim_directory_id}": "scimDirectories.delete(scimDirectoryId:)",
+    "DELETE /scim_directories/{scim_directory_id}/group_role_mappings/{mapping_id}": "scimDirectories.groupRoleMappings.delete(scimDirectoryId:mappingId:)",
+    "DELETE /sso_bypass_allowlist_users/{userID}": "ssoBypassAllowlistUsers.delete(userId:)",
+    "DELETE /users/{user_id}": "users.delete(userId:)",
+    "DELETE /users/{user_id}/backup_code": "users.backupCode.delete(userId:)",
+    "DELETE /users/{user_id}/biometric_credentials/{biometric_credential_id}": "users.biometricCredentials.delete(userId:biometricCredentialId:)",
+    "DELETE /users/{user_id}/external_accounts/{external_account_id}": "users.externalAccounts.delete(userId:externalAccountId:)",
+    "DELETE /users/{user_id}/mfa": "users.mfa.delete(userId:)",
+    "DELETE /users/{user_id}/passkeys/{passkey_identification_id}": "users.passkeys.delete(userId:passkeyIdentificationId:)",
+    "DELETE /users/{user_id}/profile_image": "users.profileImage.delete(userId:)",
+    "DELETE /users/{user_id}/totp": "users.totp.delete(userId:)",
+    "DELETE /users/{user_id}/trusted_devices/{trusted_device_id}": "users.trustedDevices.delete(userId:trustedDeviceId:)",
+    "DELETE /users/{user_id}/web3_wallets/{web3_wallet_identification_id}": "users.web3Wallets.delete(userId:web3WalletIdentificationId:)",
+    "DELETE /waitlist_entries/{waitlist_entry_id}": "waitlistEntries.delete(waitlistEntryId:)",
+    "DELETE /webhooks/svix": "webhooks.svix.delete()",
+    "GET /allowlist_identifiers": "allowlistIdentifiers.list(_:)",
+    "GET /api_keys": "apiKeys.list(_:)",
+    "GET /api_keys/{apiKeyID}": "apiKeys.get(apiKeyId:)",
+    "GET /api_keys/{apiKeyID}/secret": "apiKeys.secret.get(apiKeyId:)",
+    "GET /billing/plans": "billing.plans.list(_:)",
+    "GET /billing/prices": "billing.prices.list(_:)",
+    "GET /billing/statements": "billing.statements.list(_:)",
+    "GET /billing/statements/{statementID}": "billing.statements.get(statementId:)",
+    "GET /billing/statements/{statementID}/payment_attempts": "billing.statements.paymentAttempts.list(statementId:_:)",
+    "GET /billing/subscription_items": "billing.subscriptionItems.list(_:)",
+    "GET /blocklist_identifiers": "blocklistIdentifiers.list()",
+    "GET /clients": "clients.list(_:)",
+    "GET /clients/{client_id}": "clients.get(clientId:)",
+    "GET /directories": "directories.list(_:)",
+    "GET /directories/{directory_id}": "directories.get(directoryId:)",
+    "GET /directories/{directory_id}/group_role_mappings": "directories.groupRoleMappings.list(directoryId:)",
+    "GET /directories/{directory_id}/groups": "directories.groups.list(directoryId:_:)",
+    "GET /directories/{directory_id}/groups/{group_id}": "directories.groups.get(directoryId:groupId:)",
+    "GET /directories/{directory_id}/groups/{group_id}/members": "directories.groups.members.list(directoryId:groupId:_:)",
+    "GET /domains": "domains.list()",
+    "GET /email_addresses/{email_address_id}": "emailAddresses.get(emailAddressId:)",
+    "GET /enterprise_connections": "enterpriseConnections.list(_:)",
+    "GET /enterprise_connections/{enterprise_connection_id}": "enterpriseConnections.get(enterpriseConnectionId:)",
+    "GET /enterprise_connections/{enterprise_connection_id}/test_runs": "enterpriseConnections.testRuns.list(enterpriseConnectionId:_:)",
+    "GET /instance": "instance.get()",
+    "GET /instance/communication": "instance.communication.get()",
+    "GET /instance/oauth_application_settings": "instance.oauthApplicationSettings.get()",
+    "GET /instance/organization_settings": "instance.organizationSettings.get()",
+    "GET /instance/protect": "instance.protect.get()",
+    "GET /invitations": "invitations.list(_:)",
+    "GET /jwks": "jwks.get()",
+    "GET /jwt_templates": "jwtTemplates.list(_:)",
+    "GET /jwt_templates/{template_id}": "jwtTemplates.get(templateId:)",
+    "GET /logs": "logs.list(_:)",
+    "GET /logs/groups/{group_id}/events": "logs.groups.events.list(groupId:_:)",
+    "GET /logs/schemas": "logs.schemas.get(_:)",
+    "GET /logs/types": "logs.types.list()",
+    "GET /logs/{event_time_and_id}": "logs.get(eventTimeAndId:)",
+    "GET /m2m_tokens": "m2mTokens.list(_:)",
+    "GET /machines": "machines.list(_:)",
+    "GET /machines/{machine_id}": "machines.get(machineId:)",
+    "GET /machines/{machine_id}/secret_key": "machines.secretKey.get(machineId:)",
+    "GET /oauth_applications": "oauthApplications.list(_:)",
+    "GET /oauth_applications/{oauth_application_id}": "oauthApplications.get(oauthApplicationId:)",
+    "GET /organization_domains": "organizationDomains.list(_:)",
+    "GET /organization_invitations": "organizationInvitations.list(_:)",
+    "GET /organization_memberships": "organizationMemberships.list(_:)",
+    "GET /organization_permissions": "organizationPermissions.list(_:)",
+    "GET /organization_permissions/{permission_id}": "organizationPermissions.get(permissionId:)",
+    "GET /organization_roles": "organizationRoles.list(_:)",
+    "GET /organization_roles/{organization_role_id}": "organizationRoles.get(organizationRoleId:)",
+    "GET /organizations": "organizations.list(_:)",
+    "GET /organizations/{organization_id}": "organizations.get(organizationId:_:)",
+    "GET /organizations/{organization_id}/billing/credits": "organizations.billing.credits.get(organizationId:)",
+    "GET /organizations/{organization_id}/billing/subscription": "organizations.billing.subscription.get(organizationId:)",
+    "GET /organizations/{organization_id}/domains": "organizations.domains.list(organizationId:_:)",
+    "GET /organizations/{organization_id}/invitations": "organizations.invitations.list(organizationId:_:)",
+    "GET /organizations/{organization_id}/invitations/pending": "organizations.invitations.pending.list(organizationId:_:)",
+    "GET /organizations/{organization_id}/invitations/{invitation_id}": "organizations.invitations.get(organizationId:invitationId:)",
+    "GET /organizations/{organization_id}/memberships": "organizations.memberships.list(organizationId:_:)",
+    "GET /phone_numbers/{phone_number_id}": "phoneNumbers.get(phoneNumberId:)",
+    "GET /public/interstitial": "public.interstitial.get(_:)",
+    "GET /redirect_urls": "redirectUrls.list(_:)",
+    "GET /redirect_urls/{id}": "redirectUrls.get(id:)",
+    "GET /role_sets": "roleSets.list(_:)",
+    "GET /role_sets/{role_set_key_or_id}": "roleSets.get(roleSetKeyOrId:)",
+    "GET /saml_connections": "samlConnections.list(_:)",
+    "GET /saml_connections/{saml_connection_id}": "samlConnections.get(samlConnectionId:)",
+    "GET /scim_directories": "scimDirectories.list(_:)",
+    "GET /scim_directories/{scim_directory_id}": "scimDirectories.get(scimDirectoryId:)",
+    "GET /scim_directories/{scim_directory_id}/group_role_mappings": "scimDirectories.groupRoleMappings.list(scimDirectoryId:)",
+    "GET /sessions": "sessions.list(_:)",
+    "GET /sessions/{session_id}": "sessions.get(sessionId:)",
+    "GET /sessions/{session_id}/reverifications/{reverification_id}": "sessions.reverifications.get(sessionId:reverificationId:)",
+    "GET /sign_ups/{id}": "signUps.get(id:)",
+    "GET /signing_keys": "signingKeys.list(_:)",
+    "GET /sso_bypass_allowlist_users": "ssoBypassAllowlistUsers.list(_:)",
+    "GET /templates/{template_type}": "templates.list(templateType:_:)",
+    "GET /templates/{template_type}/{slug}": "templates.get(templateType:slug:)",
+    "GET /users": "users.list(_:)",
+    "GET /users/count": "users.count.get(_:)",
+    "GET /users/{user_id}": "users.get(userId:_:)",
+    "GET /users/{user_id}/billing/credits": "users.billing.credits.get(userId:)",
+    "GET /users/{user_id}/billing/subscription": "users.billing.subscription.get(userId:)",
+    "GET /users/{user_id}/biometric_credentials": "users.biometricCredentials.list(userId:)",
+    "GET /users/{user_id}/oauth_access_tokens/{provider}": "users.oauthAccessTokens.list(userId:provider:_:)",
+    "GET /users/{user_id}/organization_invitations": "users.organizationInvitations.list(userId:_:)",
+    "GET /users/{user_id}/organization_memberships": "users.organizationMemberships.list(userId:_:)",
+    "GET /users/{user_id}/trusted_devices": "users.trustedDevices.list(userId:)",
+    "GET /waitlist_entries": "waitlistEntries.list(_:)",
+    "PATCH /api_keys/{apiKeyID}": "apiKeys.update(apiKeyId:_:)",
+    "PATCH /beta_features/instance_settings": "betaFeatures.instanceSettings.update(_:)",
+    "PATCH /directories/{directory_id}": "directories.update(directoryId:_:)",
+    "PATCH /domains/{domain_id}": "domains.update(domainId:_:)",
+    "PATCH /email_addresses/{email_address_id}": "emailAddresses.update(emailAddressId:_:)",
+    "PATCH /enterprise_connections/{enterprise_connection_id}": "enterpriseConnections.update(enterpriseConnectionId:_:)",
+    "PATCH /instance": "instance.update(_:)",
+    "PATCH /instance/communication": "instance.communication.update(_:)",
+    "PATCH /instance/oauth_application_settings": "instance.oauthApplicationSettings.update(_:)",
+    "PATCH /instance/organization_settings": "instance.organizationSettings.update(_:)",
+    "PATCH /instance/protect": "instance.protect.update(_:)",
+    "PATCH /instance/restrictions": "instance.restrictions.update(_:)",
+    "PATCH /jwt_templates/{template_id}": "jwtTemplates.update(templateId:_:)",
+    "PATCH /machines/{machine_id}": "machines.update(machineId:_:)",
+    "PATCH /oauth_applications/{oauth_application_id}": "oauthApplications.update(oauthApplicationId:_:)",
+    "PATCH /organization_permissions/{permission_id}": "organizationPermissions.update(permissionId:_:)",
+    "PATCH /organization_roles/{organization_role_id}": "organizationRoles.update(organizationRoleId:_:)",
+    "PATCH /organizations/{organization_id}": "organizations.update(organizationId:_:)",
+    "PATCH /organizations/{organization_id}/domains/{domain_id}": "organizations.domains.update(organizationId:domainId:_:)",
+    "PATCH /organizations/{organization_id}/memberships/{user_id}": "organizations.memberships.update(organizationId:userId:_:)",
+    "PATCH /organizations/{organization_id}/memberships/{user_id}/metadata": "organizations.memberships.metadata.update(organizationId:userId:_:)",
+    "PATCH /organizations/{organization_id}/metadata": "organizations.metadata.update(organizationId:_:)",
+    "PATCH /phone_numbers/{phone_number_id}": "phoneNumbers.update(phoneNumberId:_:)",
+    "PATCH /role_sets/{role_set_key_or_id}": "roleSets.update(roleSetKeyOrId:_:)",
+    "PATCH /saml_connections/{saml_connection_id}": "samlConnections.update(samlConnectionId:_:)",
+    "PATCH /scim_directories/{scim_directory_id}": "scimDirectories.update(scimDirectoryId:_:)",
+    "PATCH /sessions/{session_id}": "sessions.update(sessionId:_:)",
+    "PATCH /sign_ups/{id}": "signUps.update(id:_:)",
+    "PATCH /users/{user_id}": "users.update(userId:_:)",
+    "PATCH /users/{user_id}/metadata": "users.metadata.update(userId:_:)",
+    "POST /actor_tokens": "actorTokens.create(_:)",
+    "POST /actor_tokens/{actor_token_id}/revoke": "actorTokens.revoke(actorTokenId:)",
+    "POST /admin_portal_link_tokens": "adminPortalLinkTokens.create(_:)",
+    "POST /admin_portal_link_tokens/{adminPortalLinkTokenID}/revoke": "adminPortalLinkTokens.revoke(adminPortalLinkTokenId:_:)",
+    "POST /agents/tasks": "agents.tasks.create(_:)",
+    "POST /agents/tasks/{agent_task_id}/revoke": "agents.tasks.revoke(agentTaskId:)",
+    "POST /allowlist_identifiers": "allowlistIdentifiers.create(_:)",
+    "POST /api_keys": "apiKeys.create(_:)",
+    "POST /api_keys/verify": "apiKeys.verify.create(_:)",
+    "POST /api_keys/{apiKeyID}/revoke": "apiKeys.revoke(apiKeyId:_:)",
+    "POST /billing/prices": "billing.prices.create(_:)",
+    "POST /billing/subscription_items/{subscription_item_id}/discounts": "billing.subscriptionItems.discounts.create(subscriptionItemId:_:)",
+    "POST /billing/subscription_items/{subscription_item_id}/extend_free_trial": "billing.subscriptionItems.extendFreeTrial(subscriptionItemId:_:)",
+    "POST /billing/subscription_items/{subscription_item_id}/price_transition": "billing.subscriptionItems.priceTransition(subscriptionItemId:_:)",
+    "POST /blocklist_identifiers": "blocklistIdentifiers.create(_:)",
+    "POST /clients/verify": "clients.verify.create(_:)",
+    "POST /clients/{client_id}/revoke": "clients.revoke(clientId:)",
+    "POST /directories": "directories.create(_:)",
+    "POST /directories/{directory_id}/group_role_mappings": "directories.groupRoleMappings.create(directoryId:_:)",
+    "POST /directories/{directory_id}/rotate_api_key": "directories.rotateApiKey(directoryId:)",
+    "POST /domains": "domains.create(_:)",
+    "POST /email_addresses": "emailAddresses.create(_:)",
+    "POST /email_addresses/{email_address_id}/attempt_verification": "emailAddresses.attemptVerification(emailAddressId:_:)",
+    "POST /email_addresses/{email_address_id}/prepare_verification": "emailAddresses.prepareVerification(emailAddressId:)",
+    "POST /enterprise_connections": "enterpriseConnections.create(_:)",
+    "POST /enterprise_connections/{enterprise_connection_id}/test_runs": "enterpriseConnections.testRuns.create(enterpriseConnectionId:)",
+    "POST /instance/change_domain": "instance.changeDomain.create(_:)",
+    "POST /invitations": "invitations.create(_:)",
+    "POST /invitations/bulk": "invitations.bulk.create(_:)",
+    "POST /invitations/{invitation_id}/revoke": "invitations.revoke(invitationId:)",
+    "POST /jwt_templates": "jwtTemplates.create(_:)",
+    "POST /m2m_tokens": "m2mTokens.create(_:)",
+    "POST /m2m_tokens/verify": "m2mTokens.verify.create(_:)",
+    "POST /m2m_tokens/{m2m_token_id}/revoke": "m2mTokens.revoke(m2mTokenId:_:)",
+    "POST /machines": "machines.create(_:)",
+    "POST /machines/{machine_id}/scopes": "machines.scopes.create(machineId:_:)",
+    "POST /machines/{machine_id}/secret_key/rotate": "machines.secretKey.rotate.create(machineId:_:)",
+    "POST /oauth_applications": "oauthApplications.create(_:)",
+    "POST /oauth_applications/access_tokens/verify": "oauthApplications.accessTokens.verify.create(_:)",
+    "POST /oauth_applications/{oauth_application_id}/revoke_token": "oauthApplications.revokeToken(oauthApplicationId:_:)",
+    "POST /oauth_applications/{oauth_application_id}/rotate_secret": "oauthApplications.rotateSecret(oauthApplicationId:)",
+    "POST /organization_permissions": "organizationPermissions.create(_:)",
+    "POST /organization_roles": "organizationRoles.create(_:)",
+    "POST /organization_roles/{organization_role_id}/permissions/{permission_id}": "organizationRoles.permissions.assign(organizationRoleId:permissionId:)",
+    "POST /organizations": "organizations.create(_:)",
+    "POST /organizations/{organization_id}/billing/credits": "organizations.billing.credits.create(organizationId:_:)",
+    "POST /organizations/{organization_id}/domains": "organizations.domains.create(organizationId:_:)",
+    "POST /organizations/{organization_id}/domains/{domain_id}/verify_ownership": "organizations.domains.verifyOwnership(organizationId:domainId:)",
+    "POST /organizations/{organization_id}/invitations": "organizations.invitations.create(organizationId:_:)",
+    "POST /organizations/{organization_id}/invitations/bulk": "organizations.invitations.bulk.create(organizationId:_:)",
+    "POST /organizations/{organization_id}/invitations/{invitation_id}/revoke": "organizations.invitations.revoke(organizationId:invitationId:_:)",
+    "POST /organizations/{organization_id}/memberships": "organizations.memberships.create(organizationId:_:)",
+    "POST /phone_numbers": "phoneNumbers.create(_:)",
+    "POST /phone_numbers/{phone_number_id}/attempt_verification": "phoneNumbers.attemptVerification(phoneNumberId:_:)",
+    "POST /phone_numbers/{phone_number_id}/prepare_verification": "phoneNumbers.prepareVerification(phoneNumberId:)",
+    "POST /proxy_checks": "proxyChecks.create(_:)",
+    "POST /redirect_urls": "redirectUrls.create(_:)",
+    "POST /role_sets": "roleSets.create(_:)",
+    "POST /role_sets/{role_set_key_or_id}/replace": "roleSets.replace(roleSetKeyOrId:_:)",
+    "POST /role_sets/{role_set_key_or_id}/roles": "roleSets.roles.add(roleSetKeyOrId:_:)",
+    "POST /role_sets/{role_set_key_or_id}/roles/replace": "roleSets.roles.replace.create(roleSetKeyOrId:_:)",
+    "POST /saml_connections": "samlConnections.create(_:)",
+    "POST /scim_directories": "scimDirectories.create(_:)",
+    "POST /scim_directories/{scim_directory_id}/group_role_mappings": "scimDirectories.groupRoleMappings.create(scimDirectoryId:_:)",
+    "POST /scim_directories/{scim_directory_id}/rotate_api_key": "scimDirectories.rotateApiKey(scimDirectoryId:)",
+    "POST /sessions": "sessions.create(_:)",
+    "POST /sessions/{session_id}/refresh": "sessions.refresh(sessionId:_:)",
+    "POST /sessions/{session_id}/revoke": "sessions.revoke(sessionId:_:)",
+    "POST /sessions/{session_id}/tokens": "sessions.tokens.create(sessionId:_:)",
+    "POST /sessions/{session_id}/tokens/{template_name}": "sessions.tokens.create(sessionId:templateName:_:)",
+    "POST /sign_in_tokens": "signInTokens.create(_:)",
+    "POST /sign_in_tokens/{sign_in_token_id}/revoke": "signInTokens.revoke(signInTokenId:)",
+    "POST /signing_keys/{signing_key_id}/promote": "signingKeys.promote(signingKeyId:)",
+    "POST /signing_keys/{signing_key_id}/revoke": "signingKeys.revoke(signingKeyId:)",
+    "POST /signing_keys/{signing_key_id}/rollback": "signingKeys.rollback(signingKeyId:)",
+    "POST /sso_bypass_allowlist_users": "ssoBypassAllowlistUsers.create(_:)",
+    "POST /templates/{template_type}/{slug}/preview": "templates.preview(templateType:slug:_:)",
+    "POST /templates/{template_type}/{slug}/revert": "templates.revert(templateType:slug:)",
+    "POST /templates/{template_type}/{slug}/toggle_delivery": "templates.toggleDelivery(templateType:slug:_:)",
+    "POST /testing_tokens": "testingTokens.create()",
+    "POST /users": "users.create(_:)",
+    "POST /users/ban": "users.ban.create(_:)",
+    "POST /users/unban": "users.unban.create(_:)",
+    "POST /users/{user_id}/ban": "users.banUserId(userId:)",
+    "POST /users/{user_id}/billing/credits": "users.billing.credits.create(userId:_:)",
+    "POST /users/{user_id}/lock": "users.lock(userId:)",
+    "POST /users/{user_id}/merge": "users.merge(userId:_:)",
+    "POST /users/{user_id}/password/set_compromised": "users.password.setCompromised.create(userId:_:)",
+    "POST /users/{user_id}/password/unset_compromised": "users.password.unsetCompromised.create(userId:)",
+    "POST /users/{user_id}/profile_image": "users.profileImage.create(userId:_:)",
+    "POST /users/{user_id}/remove_password": "users.removePassword(userId:_:)",
+    "POST /users/{user_id}/unban": "users.unbanUserId(userId:)",
+    "POST /users/{user_id}/unlock": "users.unlock(userId:)",
+    "POST /users/{user_id}/verify_password": "users.verifyPassword(userId:_:)",
+    "POST /users/{user_id}/verify_totp": "users.verifyTotp(userId:_:)",
+    "POST /waitlist_entries": "waitlistEntries.create(_:)",
+    "POST /waitlist_entries/bulk": "waitlistEntries.bulk.create(_:)",
+    "POST /waitlist_entries/{waitlist_entry_id}/invite": "waitlistEntries.invite(waitlistEntryId:_:)",
+    "POST /waitlist_entries/{waitlist_entry_id}/reject": "waitlistEntries.reject(waitlistEntryId:)",
+    "POST /webhooks/svix": "webhooks.svix.create()",
+    "POST /webhooks/svix_url": "webhooks.svixUrl.create()",
+    "PUT /beta_features/domain": "betaFeatures.domain.update(_:)",
+    "PUT /directories/{directory_id}/group_role_mappings": "directories.groupRoleMappings.replace(directoryId:_:)",
+    "PUT /oauth_applications/{oauth_application_id}/logo": "oauthApplications.logo.replace(oauthApplicationId:_:)",
+    "PUT /organizations/{organization_id}/logo": "organizations.logo.replace(organizationId:_:)",
+    "PUT /organizations/{organization_id}/metadata": "organizations.metadata.replace(organizationId:_:)",
+    "PUT /scim_directories/{scim_directory_id}/group_role_mappings": "scimDirectories.groupRoleMappings.replace(scimDirectoryId:_:)",
+    "PUT /templates/{template_type}/{slug}": "templates.upsert(templateType:slug:_:)",
+    "PUT /users/{user_id}/email_address": "users.emailAddress.replace(userId:_:)",
+    "PUT /users/{user_id}/metadata": "users.metadata.replace(userId:_:)",
+    "PUT /users/{user_id}/phone_number": "users.phoneNumber.replace(userId:_:)"
+  },
+  "types": {
+    "ActorToken": "ActorToken",
+    "AgentTask": "AgentTask",
+    "AllowlistIdentifier": "AllowlistIdentifier",
+    "BillingPaymentAttempt": "BillingPaymentAttempt",
+    "BillingPriceResponse": "BillingPriceResponse",
+    "BillingStatement": "BillingStatement",
+    "BiometricCredential": "BiometricCredential",
+    "BlocklistIdentifier": "BlocklistIdentifier",
+    "BlocklistIdentifiers": "BlocklistIdentifiers",
+    "CNameTarget": "CNameTarget",
+    "ClerkError": "ClerkError",
+    "Client": "Client",
+    "Client-2": "RevokedClient",
+    "CommerceCreditBalanceResponse": "CommerceCreditBalanceResponse",
+    "CommerceCreditLedgerResponse": "CommerceCreditLedgerResponse",
+    "CommerceDiscountRedemptionResponse": "CommerceDiscountRedemptionResponse",
+    "CommerceMoneyResponse": "CommerceMoneyResponse",
+    "CommercePayerResponse": "CommercePayerResponse",
+    "CommercePaymentMethodResponse": "CommercePaymentMethodResponse",
+    "CommercePerUnitTotal": "CommercePerUnitTotal",
+    "CommercePerUnitTotal-2": "SubscriptionPerUnitTotal",
+    "CommercePerUnitTotalTier": "CommercePerUnitTotalTier",
+    "CommercePerUnitTotalTier-2": "SubscriptionPerUnitTotalTier",
+    "CommercePlan": "CommercePlan",
+    "CommercePlan-2": "BillingPlan",
+    "CommercePlanUnitPrice": "CommercePlanUnitPrice",
+    "CommercePlanUnitPriceTier": "CommercePlanUnitPriceTier",
+    "CommercePriceTransitionDetails": "CommercePriceTransitionDetails",
+    "CommercePriceTransitionResponse": "CommercePriceTransitionResponse",
+    "CommerceSubscription": "CommerceSubscription",
+    "CommerceSubscriptionCreditResponse": "CommerceSubscriptionCreditResponse",
+    "CommerceSubscriptionItem": "CommerceSubscriptionItem",
+    "CommerceSubscriptionItem-2": "BillingSubscriptionItem",
+    "CommerceSubscriptionNextPayment": "CommerceSubscriptionNextPayment",
+    "Cookies": "Cookies",
+    "DNSTarget": "DNSTarget",
+    "DeletedObject": "DeletedObject",
+    "Directory": "Directory",
+    "DirectoryGroup": "DirectoryGroup",
+    "DirectoryGroupMember": "DirectoryGroupMember",
+    "DirectoryGroupRoleMapping": "DirectoryGroupRoleMapping",
+    "Domain": "Domain",
+    "Domains": "Domains",
+    "EmailAddress": "EmailAddress",
+    "EnterpriseAccount": "EnterpriseAccount",
+    "EnterpriseAccountConnection": "EnterpriseAccountConnection",
+    "EnterpriseConnection": "EnterpriseConnection",
+    "EnterpriseConnectionTestRun": "EnterpriseConnectionTestRun",
+    "EnterpriseConnectionTestRunResponse": "EnterpriseConnectionTestRunResponse",
+    "EnterpriseConnectionTestRuns": "EnterpriseConnectionTestRuns",
+    "EnterpriseConnections": "EnterpriseConnections",
+    "ExternalAccountWithVerification": "ExternalAccountWithVerification",
+    "FeatureResponse": "FeatureResponse",
+    "FeatureResponse-2": "BillingPlanFeature",
+    "IdentificationLink": "IdentificationLink",
+    "Instance": "Instance",
+    "InstanceCommunication": "InstanceCommunication",
+    "InstanceProtect": "InstanceProtect",
+    "InstanceRestrictions": "InstanceRestrictions",
+    "Invitation": "Invitation",
+    "JWKS": "JWKS",
+    "JWKS.ecdsa.PrivateKey": "JWKSEcdsaPrivateKey",
+    "JWKS.ecdsa.PublicKey": "JWKSEcdsaPublicKey",
+    "JWKS.ed25519.PrivateKey": "JWKSEd25519PrivateKey",
+    "JWKS.ed25519.PublicKey": "JWKSEd25519PublicKey",
+    "JWKS.rsa.PrivateKey": "JWKSRsaPrivateKey",
+    "JWKS.rsa.PublicKey": "JWKSRsaPublicKey",
+    "JWKS.symmetric.Key": "JWKSSymmetricKey",
+    "JWTTemplate": "JWTTemplate",
+    "Log": "Log",
+    "LogApplicationContext": "LogApplicationContext",
+    "LogBrowserContext": "LogBrowserContext",
+    "LogContext": "LogContext",
+    "LogDeviceContext": "LogDeviceContext",
+    "LogDomainContext": "LogDomainContext",
+    "LogEnvironmentContext": "LogEnvironmentContext",
+    "LogGroup": "LogGroup",
+    "LogLocationContext": "LogLocationContext",
+    "LogSchema": "LogSchema",
+    "LogSchemaField": "LogSchemaField",
+    "LogSchemaList": "LogSchemaList",
+    "LogWithPayload": "LogWithPayload",
+    "Machine": "Machine",
+    "MachineScope": "MachineScope",
+    "MachineWithoutScopedMachines": "MachineWithoutScopedMachines",
+    "OAuthApplication": "OAuthApplication",
+    "OAuthApplicationSettings": "OAuthApplicationSettings",
+    "OAuthApplicationWithSecret": "OAuthApplicationWithSecret",
+    "OAuthApplications": "OAuthApplications",
+    "Organization": "Organization",
+    "OrganizationCursorPage": "OrganizationCursorPage",
+    "OrganizationDomain": "OrganizationDomain",
+    "OrganizationDomains": "OrganizationDomains",
+    "OrganizationInvitation": "OrganizationInvitation",
+    "OrganizationInvitationPublicOrganizationData": "OrganizationInvitationPublicOrganizationData",
+    "OrganizationInvitationPublicUserData": "OrganizationInvitationPublicUserData",
+    "OrganizationInvitationWithPublicOrganizationData": "OrganizationInvitationWithPublicOrganizationData",
+    "OrganizationInvitations": "OrganizationInvitations",
+    "OrganizationInvitationsWithPublicOrganizationData": "OrganizationInvitationsWithPublicOrganizationData",
+    "OrganizationMembership": "OrganizationMembership",
+    "OrganizationMembershipPublicUserData": "OrganizationMembershipPublicUserData",
+    "OrganizationMemberships": "OrganizationMemberships",
+    "OrganizationSettings": "OrganizationSettings",
+    "OrganizationWithLogo": "OrganizationWithLogo",
+    "Organizations": "Organizations",
+    "OrganizationsWithoutTotalCount": "OrganizationsWithoutTotalCount",
+    "PaginatedBillingPaymentAttemptResponse": "PaginatedBillingPaymentAttemptResponse",
+    "PaginatedBillingPriceResponse": "PaginatedBillingPriceResponse",
+    "PaginatedBillingStatementResponse": "PaginatedBillingStatementResponse",
+    "PaginatedCommercePlanResponse": "PaginatedCommercePlanResponse",
+    "PaginatedCommerceSubscriptionItemResponse": "PaginatedCommerceSubscriptionItemResponse",
+    "Passkey": "Passkey",
+    "Permission": "Permission",
+    "Permissions": "Permissions",
+    "PhoneNumber": "PhoneNumber",
+    "ProxyCheck": "ProxyCheck",
+    "RedirectURL": "RedirectURL",
+    "Reverification": "Reverification",
+    "Role": "Role",
+    "RoleSet": "RoleSet",
+    "RoleSetItem": "RoleSetItem",
+    "RoleSets": "RoleSets",
+    "Roles": "Roles",
+    "SAMLAccount": "SAMLAccount",
+    "SAMLAccountConnection": "SAMLAccountConnection",
+    "SAMLConnection": "SAMLConnection",
+    "SAMLConnectionAttributeMapping": "SAMLConnectionAttributeMapping",
+    "SAMLConnectionLoginHint": "SAMLConnectionLoginHint",
+    "SAMLConnections": "SAMLConnections",
+    "SCIMDirectory": "SCIMDirectory",
+    "SCIMGroupRoleMapping": "SCIMGroupRoleMapping",
+    "SCIMUserMetadata": "SCIMUserMetadata",
+    "SSOBypassAllowlistPublicUserData": "SSOBypassAllowlistPublicUserData",
+    "SSOBypassAllowlistUser": "SSOBypassAllowlistUser",
+    "Session": "Session",
+    "Session-2": "RevokedClientSession",
+    "SessionActivityResponse": "SessionActivityResponse",
+    "SessionRefresh": "SessionRefresh",
+    "SessionTask": "SessionTask",
+    "SignInToken": "SignInToken",
+    "SignUp": "SignUp",
+    "SignUpVerification": "SignUpVerification",
+    "SignUpVerifications": "SignUpVerifications",
+    "SigningKey": "SigningKey",
+    "SigningKeys": "SigningKeys",
+    "SvixURL": "SvixURL",
+    "Template": "Template",
+    "TestingToken": "TestingToken",
+    "Token": "Token",
+    "TotalCount": "TotalCount",
+    "TrustedDevice": "TrustedDevice",
+    "User": "User",
+    "UserCursorPage": "UserCursorPage",
+    "WaitlistEntry": "WaitlistEntry",
+    "Web3Wallet": "Web3Wallet",
+    "verification_admin": "VerificationAdmin",
+    "verification_email_link": "VerificationEmailLink",
+    "verification_from_oauth": "VerificationFromOauth",
+    "verification_google_one_tap": "VerificationGoogleOneTap",
+    "verification_oauth": "VerificationOauth",
+    "verification_otp": "VerificationOtp",
+    "verification_passkey": "VerificationPasskey",
+    "verification_saml": "VerificationSaml",
+    "verification_scim": "VerificationScim",
+    "verification_ticket": "VerificationTicket",
+    "verification_web3": "VerificationWeb3"
+  }
+}
