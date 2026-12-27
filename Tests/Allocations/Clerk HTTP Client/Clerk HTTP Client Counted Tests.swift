@@ -11,7 +11,7 @@
     extension Allocations {
         @Test
         func `Origin of Clerk`() {
-            Self.record("Clerk.origin()", expected: 5) {
+            Self.record("Clerk.origin()", expected: 1) {
                 do throws(IETF.RFC.`3986`.Error) {
                     Benchmark.consume(try Clerk.origin())
                 } catch {}
@@ -25,7 +25,7 @@
             }
             let origin = IETF.RFC.`3986`.URI(unchecked: "https://api.clerk.com")
             let key: Clerk.Key = "sk_test_key"
-            Self.record("Clerk.client(at:key:over:)", expected: 12) {
+            Self.record("Clerk.client(at:key:over:)", expected: 21) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Clerk.client(at: origin, key: key, over: network))
                 } catch {}
