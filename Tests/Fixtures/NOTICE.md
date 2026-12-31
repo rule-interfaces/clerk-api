@@ -1,11 +1,11 @@
 # Notice
 
-`openapi.yaml` in this folder is Clerk's description of its Backend API, copied from
-https://github.com/clerk/openapi-specs at commit `3716b7539205d7581f15688c5ef77cdf9951e574` (committed 18 December
-2026), where it is `bapi/2026-11-18.yml`. It was copied on 27 December 2026; it was then still the newest dated
-version there. It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged.
-
-The file was not changed: it is byte-identical to the one at that commit.
+`openapi.yaml` in this folder is Clerk's description of its Backend API, copied unchanged from
+https://github.com/clerk/openapi-specs, where it is `bapi/2026-11-18.yml` on `main`. The weekly update (`.github/workflows/update.yml`) copies it
+again, from the address in `source.json`, so the history of the file says when its copy was made.
+A newer dated version there is taken by hand, together with the version header below.
+It is licensed under the MIT License, the text of which is in `LICENSE`, unchanged; the update stops when that text
+changes.
 
 ## Names
 
