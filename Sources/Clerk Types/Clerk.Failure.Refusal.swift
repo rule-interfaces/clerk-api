@@ -39,13 +39,13 @@ extension Clerk.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Clerk.Failure.Explanation.coder.serialize(.init(errors: [.init(code: code, longMessage: reason)]), into: &text)
+            text = try Clerk.Failure.Explanation.coder.serialize(.init(errors: [.init(code: code, longMessage: reason)]))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
