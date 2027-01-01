@@ -52,9 +52,10 @@ extension Clerk {
         public var bypassClientTrust: Bool?
         public var appReviewAccount: Bool?
         public var directories: [Clerk.SCIMUserMetadata]?
-        public var directory: Clerk.User.Directory?
+        public var directory: Clerk.SCIMUserMetadata?
         public var scim: Clerk.User.Scim?
 
+        @inline(never)
         public init(
             id: String,
             hasImage: Bool,
@@ -103,7 +104,7 @@ extension Clerk {
             bypassClientTrust: Bool? = nil,
             appReviewAccount: Bool? = nil,
             directories: [Clerk.SCIMUserMetadata]? = nil,
-            directory: Clerk.User.Directory? = nil,
+            directory: Clerk.SCIMUserMetadata? = nil,
             scim: Clerk.User.Scim? = nil
         ) {
             self.id = id
@@ -207,7 +208,7 @@ extension Clerk {
             bypassClientTrust: Bool?,
             appReviewAccount: Bool?,
             directories: [Clerk.SCIMUserMetadata]?,
-            directory: Clerk.User.Directory?,
+            directory: Clerk.SCIMUserMetadata?,
             scim: Clerk.User.Scim?
         ) {
             self.id = id
@@ -268,19 +269,6 @@ extension Clerk.User.Object {
     public var description: String { rawValue }
 }
 
-extension Clerk.User.Directory {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct Groups: Hashable, Sendable, JSON.Coded {
-        public var id: String
-        public var displayName: String
-
-        public init(id: String, displayName: String) {
-            self.id = id
-            self.displayName = displayName
-        }
-    }
-}
-
 extension Clerk.User.Scim {
     @Coded(keys: .snake, nulls: .omitted)
     public struct Groups: Hashable, Sendable, JSON.Coded {
@@ -297,40 +285,6 @@ extension Clerk.User.Scim {
 extension Clerk.User {
     public enum Object: String, Hashable, Sendable, JSON.Coded, CustomStringConvertible {
         case user
-    }
-}
-
-extension Clerk.User {
-    @Coded(keys: .snake, nulls: .omitted)
-    public struct Directory: Hashable, Sendable, JSON.Coded {
-        public var id: String
-        public var directoryName: String
-        public var provider: String
-        public var directoryId: String
-        public var directoryEnabled: Bool
-        public var enterpriseConnectionId: String?
-        public var groups: [Clerk.User.Directory.Groups]?
-        public var externalId: String?
-
-        public init(
-            id: String,
-            directoryName: String,
-            provider: String,
-            directoryId: String,
-            directoryEnabled: Bool,
-            enterpriseConnectionId: String? = nil,
-            groups: [Clerk.User.Directory.Groups]? = nil,
-            externalId: String? = nil
-        ) {
-            self.id = id
-            self.directoryName = directoryName
-            self.provider = provider
-            self.directoryId = directoryId
-            self.directoryEnabled = directoryEnabled
-            self.enterpriseConnectionId = enterpriseConnectionId
-            self.groups = groups
-            self.externalId = externalId
-        }
     }
 }
 

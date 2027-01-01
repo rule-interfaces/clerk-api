@@ -1,5 +1,4 @@
 public import Clerk_Contracts_2
-public import Clerk_Types
 
 extension Clerk.Path {
     public struct Directory: Sendable {
@@ -20,7 +19,7 @@ extension Clerk.Path.Directory {
         enabled: Bool? = nil,
         paused: Bool? = nil,
         provider: String? = nil,
-        attributeMapping: [String: String]? = nil,
+        attributeMapping: [String: String?]? = nil,
         groupRoleMappingEnabled: Bool? = nil,
         customAttributes: [ClerkContracts2.Directories.Request.Update.CustomAttributes]? = nil
     ) async throws(Clerk.Failure) -> Clerk.Directory {

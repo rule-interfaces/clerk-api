@@ -21,6 +21,7 @@ extension Clerk {
         public var samlConnection: Clerk.EnterpriseConnection.SamlConnection?
         public var oauthConfig: Clerk.EnterpriseConnection.OauthConfig?
 
+        @inline(never)
         public init(
             id: String,
             name: String,
@@ -131,7 +132,7 @@ extension Clerk.EnterpriseConnection.SamlConnection.LoginHint {
 }
 
 extension Clerk.EnterpriseConnection.SamlConnection {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct IdpCertificates: Hashable, Sendable, JSON.Coded {
         public var certificate: String
         public var issuedAt: Int64?

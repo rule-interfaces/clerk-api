@@ -575,6 +575,7 @@ extension ClerkContracts1.Users.Reply {
         public var user: Clerk.User
         public var deletedUser: Clerk.User
 
+        @inline(never)
         public init(user: Clerk.User, deletedUser: Clerk.User) {
             self.user = user
             self.deletedUser = deletedUser

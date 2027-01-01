@@ -1,5 +1,4 @@
 public import Clerk_Contracts_1
-public import Clerk_Types
 
 extension Clerk.Path.User {
     public struct PhoneNumber: Sendable {

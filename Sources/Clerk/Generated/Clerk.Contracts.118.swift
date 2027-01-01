@@ -1,5 +1,4 @@
 public import Clerk_Contracts_1
-public import Clerk_Types
 public import Coder
 public import IETF_RFC_3339
 public import JSON

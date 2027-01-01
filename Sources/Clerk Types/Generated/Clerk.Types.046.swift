@@ -15,7 +15,7 @@ extension Clerk {
 }
 
 extension Clerk.OrganizationCursorPage {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Cursor: Hashable, Sendable, JSON.Coded {
         public var hasNextPage: Bool
         public var startingAfter: String?

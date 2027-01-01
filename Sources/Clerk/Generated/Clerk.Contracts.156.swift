@@ -1,5 +1,4 @@
 public import Clerk_Contracts_2
-public import Clerk_Types
 
 extension Clerk.Path {
     public struct SamlConnection: Sendable {
@@ -13,8 +12,10 @@ extension Clerk.Path {
 }
 
 extension Clerk.Path.SamlConnection {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get() async throws(Clerk.Failure) -> Clerk.SAMLConnection { try await self.contract.samlConnections.get(samlConnectionId: self.samlConnectionId) }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func update(
         name: String? = nil,
         domain: String? = nil,
@@ -64,5 +65,6 @@ extension Clerk.Path.SamlConnection {
         )
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func delete() async throws(Clerk.Failure) -> Clerk.DeletedObject { try await self.contract.samlConnections.delete(samlConnectionId: self.samlConnectionId) }
 }

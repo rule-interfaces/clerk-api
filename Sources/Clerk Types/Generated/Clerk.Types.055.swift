@@ -224,7 +224,7 @@ extension Clerk.OAuthApplicationWithSecret {
 }
 
 extension Clerk.OAuthApplicationWithSecret {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct ClientIdMetadataDocumentDetails: Hashable, Sendable, JSON.Coded {
         public var preRegistered: Bool
         public var status: Clerk.OAuthApplicationWithSecret.ClientIdMetadataDocumentDetails.Status

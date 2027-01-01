@@ -13,6 +13,7 @@ extension Clerk.Path.Organization.Invitations {
 }
 
 extension Clerk.Path.Organization.Invitations.Pending {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list(limit: Int64? = nil, offset: Int64? = nil) async throws(Clerk.Failure) -> Clerk.OrganizationInvitations {
         try await self.contract.organizations.invitations.pending.list(
             organizationId: self.organizationId,

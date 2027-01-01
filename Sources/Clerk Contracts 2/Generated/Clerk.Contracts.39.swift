@@ -124,7 +124,7 @@ extension ClerkContracts2.ScimDirectories.Request {
         public var enabled: Bool?
         public var paused: Bool?
         public var provider: String?
-        public var attributeMapping: [String: String]?
+        public var attributeMapping: [String: String?]?
         public var groupRoleMappingEnabled: Bool?
         public var customAttributes: [ClerkContracts2.ScimDirectories.Request.Update.CustomAttributes]?
 
@@ -133,7 +133,7 @@ extension ClerkContracts2.ScimDirectories.Request {
             enabled: Bool? = nil,
             paused: Bool? = nil,
             provider: String? = nil,
-            attributeMapping: [String: String]? = nil,
+            attributeMapping: [String: String?]? = nil,
             groupRoleMappingEnabled: Bool? = nil,
             customAttributes: [ClerkContracts2.ScimDirectories.Request.Update.CustomAttributes]? = nil
         ) {

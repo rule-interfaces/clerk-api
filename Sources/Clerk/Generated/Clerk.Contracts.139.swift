@@ -1,5 +1,4 @@
 public import Clerk_Contracts_1
-public import Clerk_Types
 public import JSON
 
 extension Clerk.Path.Organization {

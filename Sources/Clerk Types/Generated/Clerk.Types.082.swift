@@ -27,6 +27,7 @@ extension Clerk {
         public var groupStartedAt: Int64?
         public var payload: JSON?
 
+        @inline(never)
         public init(
             object: String,
             id: Coder::Coder.Text<IETF.RFC.`9562`.UUID>,

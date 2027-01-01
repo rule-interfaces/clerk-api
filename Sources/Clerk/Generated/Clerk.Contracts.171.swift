@@ -1,5 +1,4 @@
 public import Clerk_Contracts_2
-public import Clerk_Types
 
 extension Clerk.Path.Directory {
     public struct GroupRoleMappings: Sendable {

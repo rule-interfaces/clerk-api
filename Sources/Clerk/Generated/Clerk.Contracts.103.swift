@@ -1,5 +1,4 @@
 public import Clerk_Contracts_1
-public import Clerk_Types
 
 extension Clerk.Path.User {
     public struct TrustedDevices: Sendable {
@@ -13,5 +12,6 @@ extension Clerk.Path.User {
 }
 
 extension Clerk.Path.User.TrustedDevices {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list() async throws(Clerk.Failure) -> ClerkContracts1.Users.TrustedDevices.Reply.List { try await self.contract.users.trustedDevices.list(userId: self.userId) }
 }

@@ -1,9 +1,8 @@
-public import Form
 public import JSON
 
 extension Clerk {
     public static func has(_ json: JSON, _ keys: [String]) -> Bool {
-        let present = Set((json.object ?? []).map(\.key))
+        let present = Swift.Set((json.object ?? []).map(\.key))
         return keys.allSatisfy(present.contains)
     }
 }
@@ -35,49 +34,37 @@ extension Clerk.Alternatives: JSON.Coding {
 }
 
 extension Clerk {
-    public struct Joined<Element: Hashable & Sendable & Form.Coded>: Hashable, Sendable, ExpressibleByArrayLiteral {
-        public var elements: [Element]
+    // TRACKING: rule-codes/toolchain-issues#148. Swift 6.4.x crashes on a generic enum with an indirect case in a consumed input.
+    public struct Indirect<Value: Hashable & Sendable & JSON.Coded>: Hashable, Sendable, JSON.Coded {
+        private var storage: [Value]
 
-        public init(_ elements: [Element]) { self.elements = elements }
-
-        public init(arrayLiteral elements: Element...) { self.elements = elements }
+        public init(_ value: Value) { storage = [value] }
     }
 }
 
-extension Clerk.Joined: Form.Coded {
-    public struct Fields: Form.Coding, Hashable, Sendable {
+extension Clerk.Indirect {
+    public var value: Value {
+        get { storage[0] }
+        set { storage[0] = newValue }
+    }
+}
+
+extension Clerk.Indirect {
+    public struct Codec: JSON.Coding, Hashable, Sendable {
         public init() {}
     }
 
-    public static var fields: Fields { Fields() }
+    public static var coder: Codec { Codec() }
 }
 
-extension Clerk.Joined.Fields {
-    public typealias Input = Form.Node
-    public typealias Output = Clerk.Joined<Element>
-    public typealias Buffer = Form.Node
-    public typealias Failure = Form.Error
+extension Clerk.Indirect.Codec {
+    public typealias Input = JSON.Span.Stream
+    public typealias Output = Clerk.Indirect<Value>
+    public typealias Failure = JSON.Error
 
-    public var shape: Form.Shape { .array(Element.fields.shape, .joined(by: ",")) }
+    public func parse(_ input: inout JSON.Span.Stream) throws(JSON.Error) -> Clerk.Indirect<Value> { .init(try Value.coder.parse(&input)) }
 
-    public func parse(_ input: inout Form.Node) throws(Form.Error) -> Clerk.Joined<Element> {
-        guard case .value(let text) = input else { throw .shape(path: [], expected: "a list joined by commas") }
-        var elements: [Element] = []
-        for part in text.split(separator: ",") {
-            var node = Form.Node.value(String(part))
-            elements.append(try Element.fields.parse(&node))
-        }
-        return .init(elements)
-    }
-
-    public func serialize(_ output: borrowing Clerk.Joined<Element>, into buffer: inout Form.Node) throws(Form.Error) {
-        var texts: [String] = []
-        for element in output.elements {
-            var written = Form.Node.empty
-            try Element.fields.serialize(element, into: &written)
-            guard case .value(let text) = written else { throw .shape(path: [], expected: "a single value") }
-            texts.append(text)
-        }
-        buffer = texts.isEmpty ? .empty : .value(texts.joined(separator: ","))
+    public func serialize(_ output: borrowing Clerk.Indirect<Value>, into buffer: inout Buffer) throws(JSON.Error) {
+        try Value.coder.serialize(output.value, into: &buffer)
     }
 }

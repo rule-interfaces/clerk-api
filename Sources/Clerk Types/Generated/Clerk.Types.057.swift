@@ -180,7 +180,7 @@ extension Clerk.SAMLConnection {
 }
 
 extension Clerk.SAMLConnection {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct IdpCertificates: Hashable, Sendable, JSON.Coded {
         public var certificate: String
         public var issuedAt: Int64?

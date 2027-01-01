@@ -28,6 +28,7 @@ extension Clerk {
         public var paidAt: Int64?
         public var failedAt: Int64?
 
+        @inline(never)
         public init(
             id: String,
             paymentId: String,
@@ -181,7 +182,7 @@ extension Clerk.BillingPaymentAttempt.Totals.Discounts {
 }
 
 extension Clerk.BillingPaymentAttempt.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Credits: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.BillingPaymentAttempt.Totals.Credits.Proration?
@@ -196,7 +197,7 @@ extension Clerk.BillingPaymentAttempt.Totals {
 }
 
 extension Clerk.BillingPaymentAttempt.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Discounts: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.BillingPaymentAttempt.Totals.Discounts.Proration?
@@ -248,6 +249,7 @@ extension Clerk.BillingPaymentAttempt {
         public var credits: Clerk.BillingPaymentAttempt.Totals.Credits?
         public var discounts: Clerk.BillingPaymentAttempt.Totals.Discounts?
 
+        @inline(never)
         public init(
             subtotal: Clerk.CommerceMoneyResponse,
             baseFee: Clerk.CommerceMoneyResponse,

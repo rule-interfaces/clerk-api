@@ -79,7 +79,7 @@ extension ClerkContracts2.AdminPortalLinkTokens {
 }
 
 extension ClerkContracts2.AdminPortalLinkTokens.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Create: Hashable, Sendable, JSON.Coded {
         public let object: ClerkContracts2.AdminPortalLinkTokens.Reply.Create.Object
         public var id: String
@@ -162,7 +162,7 @@ extension ClerkContracts2.AdminPortalLinkTokens.Reply {
 }
 
 extension ClerkContracts2.AdminPortalLinkTokens.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Revoke: Hashable, Sendable, JSON.Coded {
         public let object: ClerkContracts2.AdminPortalLinkTokens.Reply.Revoke.Object
         public var id: String

@@ -27,6 +27,7 @@ extension Clerk {
         public var groupType: String?
         public var groupStartedAt: Int64?
 
+        @inline(never)
         public init(
             object: String,
             id: Coder::Coder.Text<IETF.RFC.`9562`.UUID>,

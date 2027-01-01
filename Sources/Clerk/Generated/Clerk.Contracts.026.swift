@@ -12,6 +12,7 @@ extension Clerk.Path.BetaFeatures {
 }
 
 extension Clerk.Path.BetaFeatures.Domain {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func update(homeUrl: String? = nil, isSecondary: Bool? = nil) async throws(Clerk.Failure) {
         try await self.contract.betaFeatures.domain.update(ClerkContracts1.BetaFeatures.Domain.Request.Update(homeUrl: homeUrl, isSecondary: isSecondary))
     }

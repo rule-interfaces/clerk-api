@@ -14,5 +14,6 @@ extension Clerk.Path.User {
 }
 
 extension Clerk.Path.User.TrustedDevice {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func delete() async throws(Clerk.Failure) -> Clerk.TrustedDevice { try await self.contract.users.trustedDevices.delete(userId: self.userId, trustedDeviceId: self.trustedDeviceId) }
 }

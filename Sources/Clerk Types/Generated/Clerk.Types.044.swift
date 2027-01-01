@@ -130,7 +130,7 @@ extension Clerk.OrganizationDomain {
 }
 
 extension Clerk.OrganizationDomain {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct AffiliationVerification: Hashable, Sendable, JSON.Coded {
         public var status: String
         public var strategy: String
@@ -149,7 +149,7 @@ extension Clerk.OrganizationDomain {
 }
 
 extension Clerk.OrganizationDomain {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct OwnershipVerification: Hashable, Sendable, JSON.Coded {
         public var status: String
         public var strategy: String
@@ -168,7 +168,7 @@ extension Clerk.OrganizationDomain {
 }
 
 extension Clerk.OrganizationDomain {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Verification: Hashable, Sendable, JSON.Coded {
         public var status: String
         public var strategy: String

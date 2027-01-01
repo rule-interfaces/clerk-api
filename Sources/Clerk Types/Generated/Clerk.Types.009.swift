@@ -17,6 +17,7 @@ extension Clerk {
         public var nextPayment: Clerk.CommerceSubscriptionNextPayment?
         public var eligibleForFreeTrial: Bool?
 
+        @inline(never)
         public init(
             id: String,
             instanceId: String,

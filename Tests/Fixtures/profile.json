@@ -1,5 +1,6 @@
 {
   "namespace": "Clerk",
+  "description": "Tests/Fixtures/openapi.yaml",
   "operations": {
     "GET /users": "list",
     "GET /organizations": "list",

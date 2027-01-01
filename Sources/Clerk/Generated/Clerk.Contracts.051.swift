@@ -1,5 +1,4 @@
 public import Clerk_Contracts_2
-public import Clerk_Types
 
 extension Clerk.Path {
     public struct SamlConnections: Sendable {
@@ -12,10 +11,12 @@ extension Clerk.Path {
 }
 
 extension Clerk.Path.SamlConnections {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func list(limit: Int64? = nil, offset: Int64? = nil, query: String? = nil, orderBy: String? = nil, organizationId: [String]? = nil) async throws(Clerk.Failure) -> Clerk.SAMLConnections {
         try await self.contract.samlConnections.list(ClerkContracts2.SamlConnections.Request.ListQuery(limit: limit, offset: offset, query: query, orderBy: orderBy, organizationId: organizationId))
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
         name: String,
         provider: ClerkContracts2.SamlConnections.Request.Create.Provider,

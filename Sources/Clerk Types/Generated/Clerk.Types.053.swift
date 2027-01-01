@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Clerk {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct OAuthApplication: Hashable, Sendable, JSON.Coded {
         public let object: Clerk.OAuthApplication.Object
         public var id: String
@@ -219,7 +219,7 @@ extension Clerk.OAuthApplication {
 }
 
 extension Clerk.OAuthApplication {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct ClientIdMetadataDocumentDetails: Hashable, Sendable, JSON.Coded {
         public var preRegistered: Bool
         public var status: Clerk.OAuthApplication.ClientIdMetadataDocumentDetails.Status

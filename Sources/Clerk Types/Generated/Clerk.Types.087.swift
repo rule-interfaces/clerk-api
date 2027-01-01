@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Clerk {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct DirectoryGroupMember: Hashable, Sendable, JSON.Coded {
         public let object: Clerk.DirectoryGroupMember.Object
         public var id: String

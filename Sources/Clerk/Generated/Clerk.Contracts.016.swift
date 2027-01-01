@@ -15,8 +15,10 @@ extension Clerk.Path.Templates {
 }
 
 extension Clerk.Path.Templates.Item {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get() async throws(Clerk.Failure) -> Clerk.Template { try await self.contract.templates.get(templateType: self.templateType, slug: self.slug) }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func upsert(
         name: String? = nil,
         subject: String? = nil,
@@ -41,8 +43,10 @@ extension Clerk.Path.Templates.Item {
         )
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func revert() async throws(Clerk.Failure) -> Clerk.Template { try await self.contract.templates.revert(templateType: self.templateType, slug: self.slug) }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func preview(subject: String? = nil, body: String? = nil, fromEmailName: String? = nil, replyToEmailName: String? = nil) async throws(Clerk.Failure) -> JSON {
         try await self.contract.templates.preview(
             templateType: self.templateType,
@@ -51,6 +55,7 @@ extension Clerk.Path.Templates.Item {
         )
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func toggleDelivery(deliveredByClerk: Bool? = nil) async throws(Clerk.Failure) -> Clerk.Template {
         try await self.contract.templates.toggleDelivery(templateType: self.templateType, slug: self.slug, ClerkContracts1.Templates.Request.ToggleDelivery(deliveredByClerk: deliveredByClerk))
     }

@@ -21,6 +21,7 @@ extension Clerk {
         public var firstEvent: Clerk.LogGroup.FirstEvent?
         public var eventsCursor: String?
 
+        @inline(never)
         public init(
             groupId: String,
             groupType: String,
@@ -126,6 +127,7 @@ extension Clerk.LogGroup {
         public var groupStartedAt: Int64?
         public var payload: JSON?
 
+        @inline(never)
         public init(
             object: String,
             id: Coder::Coder.Text<IETF.RFC.`9562`.UUID>,

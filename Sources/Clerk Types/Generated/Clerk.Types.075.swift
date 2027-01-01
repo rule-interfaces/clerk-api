@@ -13,6 +13,7 @@ extension Clerk {
         public var totals: Clerk.BillingStatement.Totals
         public var groups: [Clerk.BillingStatement.Groups]
 
+        @inline(never)
         public init(
             id: String,
             instanceId: String,

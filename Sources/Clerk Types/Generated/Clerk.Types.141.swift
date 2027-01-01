@@ -14,6 +14,7 @@ extension Clerk {
         public var nextBillingDate: Int64?
         public var immediateCharge: Clerk.CommercePriceTransitionDetails.ImmediateCharge?
 
+        @inline(never)
         public init(
             previousPlan: Clerk.BillingPlan,
             previousPrice: Clerk.BillingPriceResponse,

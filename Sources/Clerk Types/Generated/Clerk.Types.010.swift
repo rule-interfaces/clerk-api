@@ -2,7 +2,7 @@ public import JSON
 public import JSON_Macros
 
 extension Clerk {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct CommerceCreditBalanceResponse: Hashable, Sendable, JSON.Coded {
         public var object: String
         public var balance: Clerk.CommerceCreditBalanceResponse.Balance?

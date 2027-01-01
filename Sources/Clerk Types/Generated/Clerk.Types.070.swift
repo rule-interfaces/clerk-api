@@ -34,6 +34,7 @@ extension Clerk {
         public var seats: Clerk.CommerceSubscriptionItem.Seats?
         public var totals: Clerk.CommerceSubscriptionItem.Totals?
 
+        @inline(never)
         public init(
             id: String,
             instanceId: String,
@@ -344,7 +345,7 @@ extension Clerk.CommerceSubscriptionItem.NextPayment.Totals.Discounts {
 }
 
 extension Clerk.CommerceSubscriptionItem.NextPayment.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Credits: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionItem.NextPayment.Totals.Credits.Proration?
@@ -363,7 +364,7 @@ extension Clerk.CommerceSubscriptionItem.NextPayment.Totals {
 }
 
 extension Clerk.CommerceSubscriptionItem.NextPayment.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Discounts: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionItem.NextPayment.Totals.Discounts.Proration?
@@ -403,6 +404,7 @@ extension Clerk.CommerceSubscriptionItem.NextPayment {
         public var credits: Clerk.CommerceSubscriptionItem.NextPayment.Totals.Credits?
         public var discounts: Clerk.CommerceSubscriptionItem.NextPayment.Totals.Discounts?
 
+        @inline(never)
         public init(
             subtotal: Clerk.CommerceMoneyResponse,
             baseFee: Clerk.CommerceMoneyResponse,
@@ -471,7 +473,7 @@ extension Clerk.CommerceSubscriptionItem.Totals.Discounts {
 }
 
 extension Clerk.CommerceSubscriptionItem.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Credits: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionItem.Totals.Credits.Proration?
@@ -486,7 +488,7 @@ extension Clerk.CommerceSubscriptionItem.Totals {
 }
 
 extension Clerk.CommerceSubscriptionItem.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Discounts: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionItem.Totals.Discounts.Proration?
@@ -519,7 +521,7 @@ extension Clerk.CommerceSubscriptionItem {
 }
 
 extension Clerk.CommerceSubscriptionItem {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Credits: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionItem.Credits.Proration?
@@ -657,6 +659,7 @@ extension Clerk.CommerceSubscriptionItem {
         public var perUnitTotals: [Clerk.CommercePerUnitTotal]?
         public var totals: Clerk.CommerceSubscriptionItem.NextPayment.Totals?
 
+        @inline(never)
         public init(
             amount: Clerk.CommerceSubscriptionItem.NextPayment.Amount? = nil,
             date: Int64? = nil,
@@ -695,6 +698,7 @@ extension Clerk.CommerceSubscriptionItem {
         public var credits: Clerk.CommerceSubscriptionItem.Totals.Credits?
         public var discounts: Clerk.CommerceSubscriptionItem.Totals.Discounts?
 
+        @inline(never)
         public init(
             subtotal: Clerk.CommerceMoneyResponse,
             baseFee: Clerk.CommerceMoneyResponse,

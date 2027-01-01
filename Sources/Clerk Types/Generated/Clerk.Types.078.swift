@@ -17,6 +17,7 @@ extension Clerk {
         public var creatorRole: Clerk.RoleSet.CreatorRole?
         public var roleSetMigration: Clerk.RoleSet.RoleSetMigration?
 
+        @inline(never)
         public init(
             id: String,
             name: String,

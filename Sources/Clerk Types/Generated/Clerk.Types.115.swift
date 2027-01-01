@@ -9,6 +9,7 @@ extension Clerk {
         public var perUnitTotals: [Clerk.SubscriptionPerUnitTotal]?
         public var totals: Clerk.CommerceSubscriptionNextPayment.Totals?
 
+        @inline(never)
         public init(date: Int64, amount: Clerk.CommerceMoneyResponse, perUnitTotals: [Clerk.SubscriptionPerUnitTotal]? = nil, totals: Clerk.CommerceSubscriptionNextPayment.Totals? = nil) {
             self.date = date
             self.amount = amount
@@ -66,7 +67,7 @@ extension Clerk.CommerceSubscriptionNextPayment.Totals.Discounts {
 }
 
 extension Clerk.CommerceSubscriptionNextPayment.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Credits: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionNextPayment.Totals.Credits.Proration?
@@ -85,7 +86,7 @@ extension Clerk.CommerceSubscriptionNextPayment.Totals {
 }
 
 extension Clerk.CommerceSubscriptionNextPayment.Totals {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Discounts: Hashable, Sendable, JSON.Coded {
         public var total: Clerk.CommerceMoneyResponse
         public var proration: Clerk.CommerceSubscriptionNextPayment.Totals.Discounts.Proration?
@@ -108,6 +109,7 @@ extension Clerk.CommerceSubscriptionNextPayment {
         public var credits: Clerk.CommerceSubscriptionNextPayment.Totals.Credits?
         public var discounts: Clerk.CommerceSubscriptionNextPayment.Totals.Discounts?
 
+        @inline(never)
         public init(
             subtotal: Clerk.CommerceMoneyResponse,
             baseFee: Clerk.CommerceMoneyResponse,
