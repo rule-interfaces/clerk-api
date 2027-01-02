@@ -39,6 +39,10 @@ Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; t
 
 `.product(name: "Tagged", package: "swift-tagged", moduleAliases: ["Tagged": "PointFreeTagged"])`
 
+## Start
+
+`Clerk HTTP Client` sends the header `Clerk-API-Version: 2026-11-18`, the version the code is generated from. `swift run --traits Generator "Clerk Generator" generate --description Tests/Fixtures/openapi.yaml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
+
 ## Products
 
 - `Clerk` (library)
