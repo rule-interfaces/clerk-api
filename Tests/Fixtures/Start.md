@@ -1,0 +1,1 @@
+`Clerk HTTP Client` sends the header `Clerk-API-Version: 2026-11-18`, the version the code is generated from. `swift run --traits Generator "Clerk Generator" generate --description Tests/Fixtures/openapi.yaml` writes the code again, and `coverage` in the place of `generate` lists what is missing.
