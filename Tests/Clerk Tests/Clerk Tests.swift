@@ -20,7 +20,7 @@
             let asked = Mutex<[HTTP.Router.Request]>([])
             let network = HTTP.Client.answered { request in
                 asked.withLock { $0.append(request) }
-                return HTTP.Router.Response(status: .ok, headers: [], content: #"{"id":"alid_1"}"#.utf8.map(Byte.init(bitPattern:)))
+                return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: #"{"id":"alid_1"}"#))
             }
             let client = try Clerk.client(at: Clerk.origin(), key: "sk_test_key", over: network)
             _ = try await Clerk.Path(Clerk.API(over: client)).allowlistIdentifiers.create(identifier: "user@example.com", notify: true)
@@ -31,7 +31,7 @@
             #expect(request.headers[Clerk.Version.field].map(\.text) == ["2026-11-18"])
             #expect(request.headers[.authorization].map(\.text) == ["Bearer sk_test_key"])
             #expect(request.headers[.contentType].map(\.text) == ["application/json"])
-            #expect(Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self) == #"{"identifier":"user@example.com","notify":true}"#)
+            #expect(Swift::String(decoding: request.content ?? [], as: UTF8.self) == #"{"identifier":"user@example.com","notify":true}"#)
         }
     }
 #endif

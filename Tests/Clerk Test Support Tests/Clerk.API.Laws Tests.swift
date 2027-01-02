@@ -11,7 +11,7 @@ extension `Clerk.API.Laws Tests` {
         let call: Clerk.API.Call = .apiKeys(.secret(.get(.init(apiKeyId: "ak_1"))))
         let api = Clerk.API(sending: { request in
             guard request.target.reference == "/v1/api_keys/ak_1/secret" else { return HTTP.Router.Response(status: .notFound) }
-            return HTTP.Router.Response(status: .ok, headers: [], content: #"{"secret":"s"}"#.utf8.map(Byte.init(bitPattern:)))
+            return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: #"{"secret":"s"}"#))
         })
 
         #expect(try Clerk.API.router.request(for: call).target.reference == "/v1/api_keys/ak_1/secret")
